@@ -1,6 +1,134 @@
 [
 
   {
+  "id": "visionary-woman-marketing-leader-seher-farooq-2026",
+  "visible": true,
+  "slug": "visionary-woman-marketing-leader-seher-farooq-2026",
+  "title": "The Visionary Woman Marketing Leader Redefining Hospitality & Brand Growth",
+  "shortTitle": "The Visionary Woman Marketing Leader",
+  "subtitle": "Redefining Hospitality & Brand Growth",
+  "publishedDate": "2026-12-03",
+  "category": "Marketing, Hospitality & Brand Growth",
+  "tags": [
+    "Seher Farooq",
+    "XO Consultancy",
+    "XO PR",
+    "XO Talent",
+    "Luxury Hospitality Marketing",
+    "Dubai PR Agency",
+    "F&B Marketing",
+    "Brand Building",
+    "Guest Loyalty",
+    "Influencer Marketing",
+    "Women in Business",
+    "Woman Marketing Leader",
+    "Hospitality Marketing",
+    "Dubai Business"
+  ],
+  "cover": "../images/Magazine-cover/cover-2026-seher-farooq.jpg",
+  "featured": true,
+  "readingTime": "15 min read",
+  "editor": {
+    "name": "Elena Sterling",
+    "role": "Executive Editor"
+  },
+  "preview": "Meet Seher Farooq, Founder & CEO of XO Consultancy in Dubai. Discover how she grew a small PR agency founded in 2013 into an integrated consultancy shaping luxury hospitality, fashion, beauty and wellness brands.",
+  "executiveSummary": "This special edition features Seher Farooq, Founder and CEO of XO Consultancy, headquartered in Dubai, United Arab Emirates. Founded as XO PR in 2013 and evolved into XO Consultancy in 2020, the agency shapes luxury names such as Amelia Dubai and Zenon, alongside fashion, beauty and wellness brands. Explore her views on leading under pressure, turning events into lasting relationships, earning loyalty beyond repeat visits and protecting the human touch as a business grows.",
+  "seo": {
+    "metaTitle": "Seher Farooq: Visionary Woman Marketing Leader | The Empire Insight",
+    "metaDescription": "Meet Seher Farooq, Founder & CEO of XO Consultancy, Dubai, on luxury hospitality marketing, guest loyalty and building brands people belong to.",
+    "canonicalUrl": "https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026",
+    "robots": "index, follow, max-image-preview:large",
+    "primaryKeyword": "Seher Farooq XO Consultancy",
+    "keywords": [
+      "Seher Farooq",
+      "Seher Farooq XO Consultancy",
+      "XO Consultancy Dubai",
+      "luxury hospitality marketing Dubai",
+      "F&B marketing agency Dubai",
+      "hospitality PR Dubai",
+      "Dubai PR agency",
+      "brand building strategy",
+      "woman marketing leader",
+      "influencer marketing agency Dubai",
+      "Women in Business",
+      "Global Business Magazine",
+      "Business Leadership Magazine",
+      "Business Magazine for Entrepreneurs",
+      "International Leadership Magazine"
+    ],
+    "openGraph": {
+      "type": "article",
+      "title": "The Visionary Woman Marketing Leader Redefining Hospitality & Brand Growth | The Empire Insight",
+      "description": "Discover Seher Farooq, Founder & CEO of XO Consultancy, and her approach to hospitality, brand growth and guest loyalty.",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg",
+      "imageAlt": "The Visionary Woman Marketing Leader magazine cover featuring Seher Farooq, Founder and CEO of XO Consultancy",
+      "siteName": "The Empire Insight",
+      "locale": "en_GB",
+      "publishedTime": "2026-12-03",
+      "modifiedTime": "2026-12-03",
+      "section": "Marketing, Hospitality & Brand Growth"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "The Visionary Woman Marketing Leader | Seher Farooq",
+      "description": "Explore luxury hospitality marketing and brand growth with Seher Farooq, Founder & CEO of XO Consultancy.",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg"
+    },
+    "structuredData": {
+      "@context": "https://schema.org",
+      "@type": "PublicationIssue",
+      "name": "The Visionary Woman Marketing Leader Redefining Hospitality & Brand Growth",
+      "description": "A magazine feature on Seher Farooq, Founder and CEO of XO Consultancy, on redefining hospitality and brand growth from Dubai.",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "inLanguage": "en-GB",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg",
+      "url": "https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026",
+      "contentLocation": {
+        "@type": "Country",
+        "name": "United Arab Emirates"
+      },
+      "about": {
+        "@type": "Person",
+        "name": "Seher Farooq",
+        "jobTitle": "Founder and CEO",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "XO Consultancy"
+        }
+      },
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Empire Insight"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Empire Insight",
+        "url": "https://www.theempireinsight.com"
+      },
+      "editor": {
+        "@type": "Person",
+        "name": "Elena Sterling",
+        "jobTitle": "Executive Editor"
+      }
+    }
+  },
+  "pdfUrl": "../images/article-pdf&cover/seher-farooq-2026.pdf",
+  "featuredArticle": {
+    "id": "",
+    "title": ""
+  },
+  "relatedArticles": [
+    {
+      "id": "seher-farooq-redefining-hospitality-and-brand-growth",
+      "url": "article/seher-farooq-xo-consultancy-redefining-hospitality-brand-growth-dubai"
+    }
+  ]
+}
+,
+
+  {
   "id": "inspiring-woman-leader-ahlaianne-garfinkel-2026",
   "visible": true,
   "slug": "inspiring-woman-leader-ahlaianne-garfinkel-2026",

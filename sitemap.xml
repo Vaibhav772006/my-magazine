@@ -42,7 +42,19 @@
     <priority>0.85</priority>
   </url>
 
-  <!-- Published Magazine Editions (7 editions) -->
+  <!-- Published Magazine Editions (8 editions) -->
+  <url>
+    <loc>https://www.theempireinsight.com/magazine/inspiring-woman-leader-ahlaianne-garfinkel-2026</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/magazine/inspiring-woman-leader-ahlaianne-garfinkel-2026/read</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
   <url>
     <loc>https://www.theempireinsight.com/magazine/inspiring-creative-entrepreneur-victoria-ajoku-2026</loc>
     <lastmod>2026-11-05</lastmod>

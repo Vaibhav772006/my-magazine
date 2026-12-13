@@ -7,42 +7,54 @@
   <!-- Primary Website Pages -->
   <url>
     <loc>https://www.theempireinsight.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.theempireinsight.com/magazine</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.theempireinsight.com/article</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.theempireinsight.com/beyond-business</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.theempireinsight.com/about</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://www.theempireinsight.com/contact</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
-  <!-- Published Magazine Editions (8 editions) -->
+  <!-- Published Magazine Editions (9 editions) -->
+  <url>
+    <loc>https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026/read</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
   <url>
     <loc>https://www.theempireinsight.com/magazine/inspiring-woman-leader-ahlaianne-garfinkel-2026</loc>
     <lastmod>2026-12-03</lastmod>
@@ -140,7 +152,43 @@
     <priority>0.80</priority>
   </url>
 
-  <!-- Published Articles (39 stories) -->
+  <!-- Published Articles (45 stories) -->
+  <url>
+    <loc>https://www.theempireinsight.com/article/fed-raises-interest-rates-to-4-4-25-what-it-means-for-mortgages-credit-cards-and-savings</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/uk-social-media-ban-for-under-16s-start-date-which-apps-fines-and-what-parents-should-do</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/bank-of-england-december-17-decision-what-to-expect-after-uk-inflation-data</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/poundland-administration-what-happens-to-jobs-gift-cards-and-refunds</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/uk-2026-warmest-year-on-record-what-the-met-office-data-shows</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/seher-farooq-xo-consultancy-redefining-hospitality-brand-growth-dubai</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
   <url>
     <loc>https://www.theempireinsight.com/article/ahlaianne-garfinkel-peaceful-healing-justice-mental-fitness-unspoken-word</loc>
     <lastmod>2026-12-03</lastmod>

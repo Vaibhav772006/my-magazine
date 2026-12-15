@@ -1,6 +1,130 @@
 [
 
   {
+  "id": "design-innovator-of-the-year-suman-suneja-2026",
+  "visible": true,
+  "slug": "design-innovator-of-the-year-suman-suneja-2026",
+  "title": "The Middle East's Most Influential Design Innovator of the Year, 2026",
+  "shortTitle": "Design Innovator of the Year",
+  "subtitle": "Shaping the Future of Hospitality Design",
+  "publishedDate": "2026-12-15",
+  "category": "Design, Lighting & Hospitality",
+  "tags": [
+    "Suman Suneja",
+    "Murano Lighting",
+    "Murano Lighting Company LLC",
+    "Hospitality Lighting",
+    "Bespoke Decorative Lighting",
+    "Hospitality Design",
+    "Al Ain Rotana",
+    "Jumeirah Marsa Al Arab",
+    "Laughter Yoga",
+    "The Laughter Express",
+    "Design Innovator of the Year",
+    "UAE Design Leaders",
+    "Business Leadership"
+  ],
+  "cover": "../images/Magazine-cover/cover-2026-suman-suneja.jpg",
+  "featured": true,
+  "readingTime": "9 min read",
+  "editor": {
+    "name": "Elena Sterling",
+    "role": "Executive Editor"
+  },
+  "preview": "Meet Suman Suneja, Managing Director of Murano Lighting Company LLC. Discover how he turns approved design concepts into bespoke hospitality lighting across the UAE, China, India and Jordan, and why lighting and laughter share one human purpose.",
+  "executiveSummary": "This special edition features Suman Suneja, Managing Director of Murano Lighting Company LLC, recognised as The Middle East's Most Influential Design Innovator of the Year, 2026. Murano creates bespoke decorative lighting for hospitality spaces across the UAE, China, India and Jordan, with notable projects including Al Ain Rotana and Jumeirah Marsa Al Arab, Dubai. Explore his views on listening across borders, protecting a designer's vision when budgets push back, building trust long after handover, and bringing joy to every room through laughter yoga and his film The Laughter Express.",
+  "seo": {
+    "metaTitle": "Suman Suneja: Design Innovator of the Year 2026 | The Empire Insight",
+    "metaDescription": "Meet Suman Suneja, Managing Director of Murano Lighting Company LLC, on bespoke hospitality lighting, design craftsmanship and bringing joy to every room.",
+    "canonicalUrl": "https://www.theempireinsight.com/magazine/design-innovator-of-the-year-suman-suneja-2026",
+    "robots": "index, follow, max-image-preview:large",
+    "primaryKeyword": "Suman Suneja Murano Lighting",
+    "keywords": [
+      "Suman Suneja",
+      "Suman Suneja Murano Lighting",
+      "Murano Lighting Company LLC",
+      "hospitality lighting UAE",
+      "bespoke decorative lighting",
+      "hotel lighting design",
+      "design innovator of the year 2026",
+      "Middle East design leader",
+      "laughter yoga UAE",
+      "The Laughter Express",
+      "Global Business Magazine",
+      "Business Leadership Magazine",
+      "Business Magazine for Entrepreneurs",
+      "International Leadership Magazine"
+    ],
+    "openGraph": {
+      "type": "article",
+      "title": "The Middle East's Most Influential Design Innovator of the Year, 2026 | The Empire Insight",
+      "description": "Discover Suman Suneja, Managing Director of Murano Lighting Company LLC, and his approach to hospitality lighting, craftsmanship and bringing joy to every room.",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-suman-suneja.jpg",
+      "imageAlt": "The Middle East's Most Influential Design Innovator of the Year magazine cover featuring Suman Suneja, Managing Director of Murano Lighting Company LLC",
+      "siteName": "The Empire Insight",
+      "locale": "en_GB",
+      "publishedTime": "2026-12-15",
+      "modifiedTime": "2026-12-15",
+      "section": "Design, Lighting & Hospitality"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Design Innovator of the Year 2026 | Suman Suneja",
+      "description": "Explore bespoke hospitality lighting and design craftsmanship with Suman Suneja, Managing Director of Murano Lighting Company LLC.",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-suman-suneja.jpg"
+    },
+    "structuredData": {
+      "@context": "https://schema.org",
+      "@type": "PublicationIssue",
+      "name": "The Middle East's Most Influential Design Innovator of the Year, 2026",
+      "description": "A magazine feature on Suman Suneja, Managing Director of Murano Lighting Company LLC, on shaping the future of hospitality design.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "inLanguage": "en-GB",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-suman-suneja.jpg",
+      "url": "https://www.theempireinsight.com/magazine/design-innovator-of-the-year-suman-suneja-2026",
+      "contentLocation": {
+        "@type": "Country",
+        "name": "United Arab Emirates"
+      },
+      "about": {
+        "@type": "Person",
+        "name": "Suman Suneja",
+        "jobTitle": "Managing Director",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Murano Lighting Company LLC"
+        }
+      },
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Empire Insight"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Empire Insight",
+        "url": "https://www.theempireinsight.com"
+      },
+      "editor": {
+        "@type": "Person",
+        "name": "Elena Sterling",
+        "jobTitle": "Executive Editor"
+      }
+    }
+  },
+  "pdfUrl": "../images/article-pdf&cover/suman-suneja-2026.pdf",
+  "featuredArticle": {
+    "id": "",
+    "title": ""
+  },
+  "relatedArticles": [
+    {
+      "id": "suman-suneja-light-craft-and-laughter-hospitality-design",
+      "url": "article/suman-suneja-murano-lighting-hospitality-design-laughter-yoga-uae"
+    }
+  ]
+},
+  {
   "id": "visionary-woman-marketing-leader-seher-farooq-2026",
   "visible": true,
   "slug": "visionary-woman-marketing-leader-seher-farooq-2026",

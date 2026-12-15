@@ -1,6 +1,128 @@
 [
 
   {
+  "id": "most-influential-women-in-global-business-dr-zarine-manchanda-2026",
+  "visible": true,
+  "slug": "most-influential-women-in-global-business-dr-zarine-manchanda-2026",
+  "title": "The Most Influential Women in Global Business, 2026",
+  "shortTitle": "The Most Influential Women in Global Business",
+  "subtitle": "Where Compassion Meets Commerce",
+  "publishedDate": "2026-12-15",
+  "category": "Women in Global Business",
+  "tags": [
+    "Dr. Zarine Manchanda",
+    "Zarine Manchanda Company",
+    "Zarine Manchanda Foundation",
+    "Zarine Manchanda Cafe",
+    "Purpose-Led Business",
+    "Women in Business",
+    "Women Leaders",
+    "Most Influential Women in Global Business",
+    "Mumbai Entrepreneur",
+    "Philanthropy",
+    "Hospitality Leadership"
+  ],
+  "cover": "../images/Magazine-cover/cover-2026-dr-zarine-manchanda.jpg",
+  "featured": true,
+  "readingTime": "8 min read",
+  "editor": {
+    "name": "Elena Sterling",
+    "role": "Executive Editor"
+  },
+  "preview": "Meet Dr. Zarine Manchanda, Chief Executive Officer of Zarine Manchanda Company in Mumbai. Discover how a rejected film hopeful built a portfolio spanning hospitality, regional cuisine, private security and philanthropy on one principle: commerce works best when it is anchored in care.",
+  "executiveSummary": "This special edition features Dr. Zarine Manchanda, Chief Executive Officer of Zarine Manchanda Company, based in Mumbai, India, and recognised among The Most Influential Women in Global Business, 2026. Her ventures include the Zarine Manchanda Cafe, Heavenly Flavours, Flavours of Himachal Pradesh, a premium security services firm and the Zarine Manchanda Foundation. Explore her views on turning setbacks into strategy, giving with dignity, growing without losing authenticity, women in leadership and the next chapter of international franchising and public life.",
+  "seo": {
+    "metaTitle": "Dr. Zarine Manchanda: Most Influential Women in Global Business 2026 | The Empire Insight",
+    "metaDescription": "Meet Dr. Zarine Manchanda, CEO of Zarine Manchanda Company, Mumbai, on purpose-led business, hospitality, philanthropy and leading with conscience.",
+    "canonicalUrl": "https://www.theempireinsight.com/magazine/most-influential-women-in-global-business-dr-zarine-manchanda-2026",
+    "robots": "index, follow, max-image-preview:large",
+    "primaryKeyword": "Dr. Zarine Manchanda",
+    "keywords": [
+      "Dr. Zarine Manchanda",
+      "Zarine Manchanda Company",
+      "Zarine Manchanda Cafe",
+      "Zarine Manchanda Foundation",
+      "most influential women in global business",
+      "women entrepreneurs India",
+      "Mumbai woman CEO",
+      "purpose-led business",
+      "Women in Business",
+      "Global Business Magazine",
+      "Business Leadership Magazine",
+      "Business Magazine for Entrepreneurs",
+      "International Leadership Magazine"
+    ],
+    "openGraph": {
+      "type": "article",
+      "title": "The Most Influential Women in Global Business, 2026 | The Empire Insight",
+      "description": "Discover Dr. Zarine Manchanda, CEO of Zarine Manchanda Company, and her approach to purpose-led business, hospitality and philanthropy.",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-dr-zarine-manchanda.jpg",
+      "imageAlt": "The Most Influential Women in Global Business magazine cover featuring Dr. Zarine Manchanda, Chief Executive Officer of Zarine Manchanda Company",
+      "siteName": "The Empire Insight",
+      "locale": "en_GB",
+      "publishedTime": "2026-12-15",
+      "modifiedTime": "2026-12-15",
+      "section": "Women in Global Business"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Most Influential Women in Global Business 2026 | Dr. Zarine Manchanda",
+      "description": "Explore purpose-led business and leadership with Dr. Zarine Manchanda, CEO of Zarine Manchanda Company.",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-dr-zarine-manchanda.jpg"
+    },
+    "structuredData": {
+      "@context": "https://schema.org",
+      "@type": "PublicationIssue",
+      "name": "The Most Influential Women in Global Business, 2026",
+      "description": "A magazine feature on Dr. Zarine Manchanda, Chief Executive Officer of Zarine Manchanda Company, on purpose-led business and leadership from Mumbai.",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "inLanguage": "en-GB",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-dr-zarine-manchanda.jpg",
+      "url": "https://www.theempireinsight.com/magazine/most-influential-women-in-global-business-dr-zarine-manchanda-2026",
+      "contentLocation": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "about": {
+        "@type": "Person",
+        "name": "Dr. Zarine Manchanda",
+        "jobTitle": "Chief Executive Officer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Zarine Manchanda Company"
+        }
+      },
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Empire Insight"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Empire Insight",
+        "url": "https://www.theempireinsight.com"
+      },
+      "editor": {
+        "@type": "Person",
+        "name": "Elena Sterling",
+        "jobTitle": "Executive Editor"
+      }
+    }
+  },
+  "pdfUrl": "",
+  "featuredArticle": {
+    "id": "",
+    "title": ""
+  },
+  "relatedArticles": [
+    {
+      "id": "dr-zarine-manchanda-where-compassion-meets-commerce",
+      "url": "article/dr-zarine-manchanda-where-compassion-meets-commerce-mumbai"
+    }
+  ]
+}
+  ,
+  {
   "id": "design-innovator-of-the-year-suman-suneja-2026",
   "visible": true,
   "slug": "design-innovator-of-the-year-suman-suneja-2026",

@@ -246,133 +246,8 @@
     }
   ]
 },
-  {
-  "id": "visionary-woman-marketing-leader-seher-farooq-2026",
-  "visible": true,
-  "slug": "visionary-woman-marketing-leader-seher-farooq-2026",
-  "title": "The Visionary Woman Marketing Leader Redefining Hospitality & Brand Growth",
-  "shortTitle": "The Visionary Woman Marketing Leader",
-  "subtitle": "Redefining Hospitality & Brand Growth",
-  "publishedDate": "2026-12-03",
-  "category": "Marketing, Hospitality & Brand Growth",
-  "tags": [
-    "Seher Farooq",
-    "XO Consultancy",
-    "XO PR",
-    "XO Talent",
-    "Luxury Hospitality Marketing",
-    "Dubai PR Agency",
-    "F&B Marketing",
-    "Brand Building",
-    "Guest Loyalty",
-    "Influencer Marketing",
-    "Women in Business",
-    "Woman Marketing Leader",
-    "Hospitality Marketing",
-    "Dubai Business"
-  ],
-  "cover": "../images/Magazine-cover/cover-2026-seher-farooq.jpg",
-  "featured": true,
-  "readingTime": "15 min read",
-  "editor": {
-    "name": "Elena Sterling",
-    "role": "Executive Editor"
-  },
-  "preview": "Meet Seher Farooq, Founder & CEO of XO Consultancy in Dubai. Discover how she grew a small PR agency founded in 2013 into an integrated consultancy shaping luxury hospitality, fashion, beauty and wellness brands.",
-  "executiveSummary": "This special edition features Seher Farooq, Founder and CEO of XO Consultancy, headquartered in Dubai, United Arab Emirates. Founded as XO PR in 2013 and evolved into XO Consultancy in 2020, the agency shapes luxury names such as Amelia Dubai and Zenon, alongside fashion, beauty and wellness brands. Explore her views on leading under pressure, turning events into lasting relationships, earning loyalty beyond repeat visits and protecting the human touch as a business grows.",
-  "seo": {
-    "metaTitle": "Seher Farooq: Visionary Woman Marketing Leader | The Empire Insight",
-    "metaDescription": "Meet Seher Farooq, Founder & CEO of XO Consultancy, Dubai, on luxury hospitality marketing, guest loyalty and building brands people belong to.",
-    "canonicalUrl": "https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026",
-    "robots": "index, follow, max-image-preview:large",
-    "primaryKeyword": "Seher Farooq XO Consultancy",
-    "keywords": [
-      "Seher Farooq",
-      "Seher Farooq XO Consultancy",
-      "XO Consultancy Dubai",
-      "luxury hospitality marketing Dubai",
-      "F&B marketing agency Dubai",
-      "hospitality PR Dubai",
-      "Dubai PR agency",
-      "brand building strategy",
-      "woman marketing leader",
-      "influencer marketing agency Dubai",
-      "Women in Business",
-      "Global Business Magazine",
-      "Business Leadership Magazine",
-      "Business Magazine for Entrepreneurs",
-      "International Leadership Magazine"
-    ],
-    "openGraph": {
-      "type": "article",
-      "title": "The Visionary Woman Marketing Leader Redefining Hospitality & Brand Growth | The Empire Insight",
-      "description": "Discover Seher Farooq, Founder & CEO of XO Consultancy, and her approach to hospitality, brand growth and guest loyalty.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg",
-      "imageAlt": "The Visionary Woman Marketing Leader magazine cover featuring Seher Farooq, Founder and CEO of XO Consultancy",
-      "siteName": "The Empire Insight",
-      "locale": "en_GB",
-      "publishedTime": "2026-12-03",
-      "modifiedTime": "2026-12-03",
-      "section": "Marketing, Hospitality & Brand Growth"
-    },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "The Visionary Woman Marketing Leader | Seher Farooq",
-      "description": "Explore luxury hospitality marketing and brand growth with Seher Farooq, Founder & CEO of XO Consultancy.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg"
-    },
-    "structuredData": {
-      "@context": "https://schema.org",
-      "@type": "PublicationIssue",
-      "name": "The Visionary Woman Marketing Leader Redefining Hospitality & Brand Growth",
-      "description": "A magazine feature on Seher Farooq, Founder and CEO of XO Consultancy, on redefining hospitality and brand growth from Dubai.",
-      "datePublished": "2026-12-03",
-      "dateModified": "2026-12-03",
-      "inLanguage": "en-GB",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg",
-      "url": "https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026",
-      "contentLocation": {
-        "@type": "Country",
-        "name": "United Arab Emirates"
-      },
-      "about": {
-        "@type": "Person",
-        "name": "Seher Farooq",
-        "jobTitle": "Founder and CEO",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "XO Consultancy"
-        }
-      },
-      "isPartOf": {
-        "@type": "Periodical",
-        "name": "The Empire Insight"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "The Empire Insight",
-        "url": "https://www.theempireinsight.com"
-      },
-      "editor": {
-        "@type": "Person",
-        "name": "Elena Sterling",
-        "jobTitle": "Executive Editor"
-      }
-    }
-  },
-  "pdfUrl": "../images/article-pdf&cover/seher-farooq-2026.pdf",
-  "featuredArticle": {
-    "id": "",
-    "title": ""
-  },
-  "relatedArticles": [
-    {
-      "id": "seher-farooq-redefining-hospitality-and-brand-growth",
-      "url": "article/seher-farooq-xo-consultancy-redefining-hospitality-brand-growth-dubai"
-    }
-  ]
-}
-,
+
+
 
   {
   "id": "inspiring-woman-leader-ahlaianne-garfinkel-2026",
@@ -510,6 +385,133 @@
     {
       "id": "ahlaianne-garfinkel-justice-mental-fitness-and-success",
       "url": "article/ahlaianne-garfinkel-peaceful-healing-justice-mental-fitness-unspoken-word"
+    }
+  ]
+}
+,
+  {
+  "id": "visionary-woman-marketing-leader-seher-farooq-2026",
+  "visible": true,
+  "slug": "visionary-woman-marketing-leader-seher-farooq-2026",
+  "title": "The Visionary Woman Marketing Leader Redefining Hospitality & Brand Growth",
+  "shortTitle": "The Visionary Woman Marketing Leader",
+  "subtitle": "Redefining Hospitality & Brand Growth",
+  "publishedDate": "2026-12-03",
+  "category": "Marketing, Hospitality & Brand Growth",
+  "tags": [
+    "Seher Farooq",
+    "XO Consultancy",
+    "XO PR",
+    "XO Talent",
+    "Luxury Hospitality Marketing",
+    "Dubai PR Agency",
+    "F&B Marketing",
+    "Brand Building",
+    "Guest Loyalty",
+    "Influencer Marketing",
+    "Women in Business",
+    "Woman Marketing Leader",
+    "Hospitality Marketing",
+    "Dubai Business"
+  ],
+  "cover": "../images/Magazine-cover/cover-2026-seher-farooq.jpg",
+  "featured": true,
+  "readingTime": "15 min read",
+  "editor": {
+    "name": "Elena Sterling",
+    "role": "Executive Editor"
+  },
+  "preview": "Meet Seher Farooq, Founder & CEO of XO Consultancy in Dubai. Discover how she grew a small PR agency founded in 2013 into an integrated consultancy shaping luxury hospitality, fashion, beauty and wellness brands.",
+  "executiveSummary": "This special edition features Seher Farooq, Founder and CEO of XO Consultancy, headquartered in Dubai, United Arab Emirates. Founded as XO PR in 2013 and evolved into XO Consultancy in 2020, the agency shapes luxury names such as Amelia Dubai and Zenon, alongside fashion, beauty and wellness brands. Explore her views on leading under pressure, turning events into lasting relationships, earning loyalty beyond repeat visits and protecting the human touch as a business grows.",
+  "seo": {
+    "metaTitle": "Seher Farooq: Visionary Woman Marketing Leader | The Empire Insight",
+    "metaDescription": "Meet Seher Farooq, Founder & CEO of XO Consultancy, Dubai, on luxury hospitality marketing, guest loyalty and building brands people belong to.",
+    "canonicalUrl": "https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026",
+    "robots": "index, follow, max-image-preview:large",
+    "primaryKeyword": "Seher Farooq XO Consultancy",
+    "keywords": [
+      "Seher Farooq",
+      "Seher Farooq XO Consultancy",
+      "XO Consultancy Dubai",
+      "luxury hospitality marketing Dubai",
+      "F&B marketing agency Dubai",
+      "hospitality PR Dubai",
+      "Dubai PR agency",
+      "brand building strategy",
+      "woman marketing leader",
+      "influencer marketing agency Dubai",
+      "Women in Business",
+      "Global Business Magazine",
+      "Business Leadership Magazine",
+      "Business Magazine for Entrepreneurs",
+      "International Leadership Magazine"
+    ],
+    "openGraph": {
+      "type": "article",
+      "title": "The Visionary Woman Marketing Leader Redefining Hospitality & Brand Growth | The Empire Insight",
+      "description": "Discover Seher Farooq, Founder & CEO of XO Consultancy, and her approach to hospitality, brand growth and guest loyalty.",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg",
+      "imageAlt": "The Visionary Woman Marketing Leader magazine cover featuring Seher Farooq, Founder and CEO of XO Consultancy",
+      "siteName": "The Empire Insight",
+      "locale": "en_GB",
+      "publishedTime": "2026-11-10",
+      "modifiedTime": "2026-11-10",
+      "section": "Marketing, Hospitality & Brand Growth"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "The Visionary Woman Marketing Leader | Seher Farooq",
+      "description": "Explore luxury hospitality marketing and brand growth with Seher Farooq, Founder & CEO of XO Consultancy.",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg"
+    },
+    "structuredData": {
+      "@context": "https://schema.org",
+      "@type": "PublicationIssue",
+      "name": "The Visionary Woman Marketing Leader Redefining Hospitality & Brand Growth",
+      "description": "A magazine feature on Seher Farooq, Founder and CEO of XO Consultancy, on redefining hospitality and brand growth from Dubai.",
+      "datePublished": "2026-11-10",
+      "dateModified": "2026-11-10",
+      "inLanguage": "en-GB",
+      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg",
+      "url": "https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026",
+      "contentLocation": {
+        "@type": "Country",
+        "name": "United Arab Emirates"
+      },
+      "about": {
+        "@type": "Person",
+        "name": "Seher Farooq",
+        "jobTitle": "Founder and CEO",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "XO Consultancy"
+        }
+      },
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Empire Insight"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Empire Insight",
+        "url": "https://www.theempireinsight.com"
+      },
+      "editor": {
+        "@type": "Person",
+        "name": "Elena Sterling",
+        "jobTitle": "Executive Editor"
+      }
+    }
+  },
+  "pdfUrl": "../images/article-pdf&cover/seher-farooq-2026.pdf",
+  "featuredArticle": {
+    "id": "",
+    "title": ""
+  },
+  "relatedArticles": [
+    {
+      "id": "seher-farooq-redefining-hospitality-and-brand-growth",
+      "url": "article/seher-farooq-xo-consultancy-redefining-hospitality-brand-growth-dubai"
     }
   ]
 }
@@ -969,353 +971,5 @@
       }
     ],
     "category": "Women in Leadership"
-  },
-  {
-    "id": "business-woman-2026",
-    "visible": true,
-    "slug": "business-woman-of-the-year-2026",
-    "title": "Business Woman of the Year: Inspiring Women Shaping a Stronger Tomorrow",
-    "shortTitle": "Business Woman of the Year",
-    "subtitle": "\"Success Looks Better When Women Lift Each Other Higher\"",
-    "volume": "Vol. 01",
-    "issue": "Special Edition 2026",
-    "edition": "Annual Edition 2026",
-    "publishedDate": "2026-03-01",
-    "category": "Leadership & Business",
-    "tags": [
-      "Women in Leadership",
-      "Executive Impact",
-      "Visionary Leaders",
-      "Empowerment",
-      "Strategy",
-      "Female Founders",
-      "Mentorship"
-    ],
-    "cover": "../images/Magazine-cover/cover-2026-business-woman.jpg",
-    "featured": true,
-    "readingTime": "45 min read",
-    "pageCount": 68,
-    "issn": "2834-9121",
-    "editor": {
-      "name": "Elena Sterling",
-      "role": "Executive Editor"
-    },
-    "preview": "Celebrating trailblazing female founders, CEOs, and innovators breaking glass ceilings and redefining global leadership with vision, purpose, and enduring impact.",
-    "executiveSummary": "This landmark 2026 edition spotlights the women reshaping corporate governance, venture capital, and frontier innovation. Through exclusive profiles and data-driven insights, we examine how inclusive executive cultures drive sustainable enterprise growth.",
-    "seo": {
-      "metaTitle": "Business Woman of the Year 2026 | The Empire Insight",
-      "metaDescription": "Read profiles of inspiring women CEOs and founders shaping global business in 2026. Leadership insights, venture capital trends and mentorship stories.",
-      "canonicalUrl": "https://www.theempireinsight.com/magazine/business-woman-of-the-year-2026",
-      "robots": "index, follow, max-image-preview:large",
-      "primaryKeyword": "Business Woman of the Year 2026",
-      "keywords": [
-        "Business Woman of the Year 2026",
-        "Women in Leadership",
-        "Global Business Leaders",
-        "Inspiring business leaders",
-        "Influential CEOs and entrepreneurs",
-        "Female founders",
-        "Global Business Magazine",
-        "Business Leadership Magazine",
-        "Business Magazine for Entrepreneurs",
-        "Successful CEO stories",
-        "Global business success stories",
-        "International Leadership Magazine"
-      ],
-      "openGraph": {
-        "type": "article",
-        "title": "Business Woman of the Year 2026 | The Empire Insight",
-        "description": "Inspiring women CEOs and founders shaping global business. Read the 2026 special edition.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-business-woman.jpg",
-        "imageAlt": "Cover of The Empire Insight Business Woman of the Year 2026",
-        "siteName": "The Empire Insight",
-        "locale": "en_US",
-        "publishedTime": "2026-03-01",
-        "modifiedTime": "2026-10-14",
-        "section": "Leadership & Business"
-      },
-      "twitter": {
-        "card": "summary_large_image",
-        "title": "Business Woman of the Year 2026",
-        "description": "Profiles of inspiring women leaders shaping a stronger tomorrow.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-business-woman.jpg"
-      },
-      "structuredData": {
-        "@context": "https://schema.org",
-        "@type": "PublicationIssue",
-        "name": "Business Woman of the Year 2026",
-        "description": "Executive profiles and insights on women shaping global business leadership in 2026.",
-        "issueNumber": "Special Edition 2026",
-        "volumeNumber": "1",
-        "datePublished": "2026-03-01",
-        "dateModified": "2026-10-14",
-        "inLanguage": "en",
-        "numberOfPages": 68,
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-business-woman.jpg",
-        "url": "https://www.theempireinsight.com/magazine/business-woman-of-the-year-2026",
-        "isPartOf": {
-          "@type": "Periodical",
-          "name": "The Empire Insight",
-          "issn": "2834-9121"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "The Empire Insight",
-          "url": "https://www.theempireinsight.com"
-        },
-        "editor": {
-          "@type": "Person",
-          "name": "Elena Sterling",
-          "jobTitle": "Executive Editor"
-        }
-      }
-    },
-    "pdfUrl": "../images/article-pdf&cover/Article No 1.pdf",
-    "featuredArticle": {
-      "id": "1",
-      "url": "article/empower-to-elevate"
-    },
-    "relatedArticles": [
-      {
-        "id": "1",
-        "url": "article/empower-to-elevate"
-      },
-      {
-        "id": "2",
-        "url": "article/performance-cultures-start-with-people"
-      }
-    ]
-  },
-  {
-    "id": "marketing-leaders-2026",
-    "visible": true,
-    "slug": "influential-marketing-leaders-2026",
-    "title": "The Most Influential Marketing Leaders Shaping 2026",
-    "shortTitle": "Marketing Leaders 2026",
-    "subtitle": "\"Great marketing builds a better tomorrow.\"",
-    "volume": "Vol. 01",
-    "issue": "Spring Edition 2026",
-    "edition": "Spring Edition 2026",
-    "publishedDate": "2026-04-01",
-    "category": "Workplace & Culture",
-    "tags": [
-      "Brand Strategy",
-      "CMO Insights",
-      "Market Disruption",
-      "Purpose-Driven Brands",
-      "Culture",
-      "Growth Marketing",
-      "Customer Experience"
-    ],
-    "cover": "../images/Magazine-cover/cover-2026-marketing-leaders.jpg",
-    "featured": true,
-    "readingTime": "42 min read",
-    "pageCount": 64,
-    "issn": "2834-9121",
-    "editor": {
-      "name": "Harrison Cole",
-      "role": "Senior Editor"
-    },
-    "preview": "Discover the visionary brand builders and chief marketing officers harmonizing emotional resonance, performance data, and cultural movements.",
-    "executiveSummary": "In an era of hyper-personalized media and algorithmic fatigue, the most influential CMOs are turning to authentic purpose, human resonance, and community-first storytelling.",
-    "seo": {
-      "metaTitle": "Most Influential Marketing Leaders 2026 | The Empire Insight",
-      "metaDescription": "Meet the CMOs and brand builders shaping 2026. Insights on brand growth, purpose-driven marketing, customer experience and global market expansion.",
-      "canonicalUrl": "https://www.theempireinsight.com/magazine/influential-marketing-leaders-2026",
-      "robots": "index, follow, max-image-preview:large",
-      "primaryKeyword": "marketing leaders 2026",
-      "keywords": [
-        "Marketing leaders 2026",
-        "Most influential marketing leaders",
-        "CMO insights",
-        "Brand strategy",
-        "Global Business Leaders",
-        "Influential CEOs and entrepreneurs",
-        "Visionary business leaders",
-        "Business leadership insights",
-        "International Business Magazine",
-        "Global Executive Magazine",
-        "Business Leaders Magazine",
-        "Best magazine for business leaders"
-      ],
-      "openGraph": {
-        "type": "article",
-        "title": "Most Influential Marketing Leaders 2026 | The Empire Insight",
-        "description": "Brand builders and CMOs turning purpose and data into lasting growth.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-marketing-leaders.jpg",
-        "imageAlt": "Cover of The Empire Insight Marketing Leaders 2026 Spring Edition",
-        "siteName": "The Empire Insight",
-        "locale": "en_US",
-        "publishedTime": "2026-04-01",
-        "modifiedTime": "2026-10-14",
-        "section": "Workplace & Culture"
-      },
-      "twitter": {
-        "card": "summary_large_image",
-        "title": "Most Influential Marketing Leaders 2026",
-        "description": "Brands, people and strategies that move the world.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-marketing-leaders.jpg"
-      },
-      "structuredData": {
-        "@context": "https://schema.org",
-        "@type": "PublicationIssue",
-        "name": "The Most Influential Marketing Leaders Shaping 2026",
-        "description": "Profiles of CMOs and brand strategists redefining brand equity and growth in 2026.",
-        "issueNumber": "Spring Edition 2026",
-        "volumeNumber": "1",
-        "datePublished": "2026-04-01",
-        "dateModified": "2026-10-14",
-        "inLanguage": "en",
-        "numberOfPages": 64,
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-marketing-leaders.jpg",
-        "url": "https://www.theempireinsight.com/magazine/influential-marketing-leaders-2026",
-        "isPartOf": {
-          "@type": "Periodical",
-          "name": "The Empire Insight",
-          "issn": "2834-9121"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "The Empire Insight",
-          "url": "https://www.theempireinsight.com"
-        },
-        "editor": {
-          "@type": "Person",
-          "name": "Harrison Cole",
-          "jobTitle": "Senior Editor"
-        }
-      }
-    },
-    "pdfUrl": "../images/article-pdf&cover/Article No 3.pdf",
-    "featuredArticle": {
-      "id": "2",
-      "url": "article/performance-cultures-start-with-people"
-    },
-    "relatedArticles": [
-      {
-        "id": "2",
-        "url": "article/performance-cultures-start-with-people"
-      },
-      {
-        "id": "5",
-        "url": "article/from-stability-to-agility"
-      }
-    ]
-  },
-  {
-    "id": "tech-leaders-2026",
-    "visible": true,
-    "slug": "tech-leaders-to-watch-2026",
-    "title": "Tech Leaders to Watch in 2026: Innovation, People & Impact",
-    "shortTitle": "Tech Leaders 2026",
-    "subtitle": "\"Technology creates opportunities. People turn them into impact.\"",
-    "volume": "Vol. 01",
-    "issue": "Tech Frontier 2026",
-    "edition": "Tech Frontier 2026",
-    "publishedDate": "2026-05-01",
-    "category": "Technology & AI",
-    "tags": [
-      "Frontier Tech",
-      "AI Architecture",
-      "Engineering Leadership",
-      "Digital Transformation",
-      "Innovation",
-      "Autonomous Agents",
-      "CTO Insights"
-    ],
-    "cover": "../images/Magazine-cover/cover-2026-tech-leaders.jpg",
-    "featured": true,
-    "readingTime": "48 min read",
-    "pageCount": 72,
-    "issn": "2834-9121",
-    "editor": {
-      "name": "Sophia Lin",
-      "role": "Technology Editor"
-    },
-    "preview": "Spotlighting the elite technologists, CTOs, and AI pioneers translating breakthroughs in compute and intelligent agents into transformative human progress.",
-    "executiveSummary": "A definitive chronicle of 2026's tech vanguard - engineering founders and technology chiefs solving fundamental infrastructure bottlenecks, autonomous intelligence, and human-centric computing.",
-    "seo": {
-      "metaTitle": "Tech Leaders to Watch in 2026 | The Empire Insight",
-      "metaDescription": "Discover the CTOs, AI pioneers and engineering founders to watch in 2026. Insights on autonomous agents, deep tech and digital transformation.",
-      "canonicalUrl": "https://www.theempireinsight.com/magazine/tech-leaders-to-watch-2026",
-      "robots": "index, follow, max-image-preview:large",
-      "primaryKeyword": "tech leaders to watch 2026",
-      "keywords": [
-        "Tech leaders 2026",
-        "Tech leaders to watch",
-        "AI leaders 2026",
-        "CTO insights",
-        "Global Business Leaders",
-        "Visionary business leaders",
-        "Business Magazine for Entrepreneurs",
-        "Global magazine for CEOs and entrepreneurs",
-        "Global CEO interviews",
-        "Global entrepreneur stories",
-        "Business leadership insights",
-        "International Business Magazine"
-      ],
-      "openGraph": {
-        "type": "article",
-        "title": "Tech Leaders to Watch in 2026 | The Empire Insight",
-        "description": "The CTOs and AI pioneers turning innovation into human impact.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-tech-leaders.jpg",
-        "imageAlt": "Cover of The Empire Insight Tech Leaders to Watch in 2026",
-        "siteName": "The Empire Insight",
-        "locale": "en_US",
-        "publishedTime": "2026-05-01",
-        "modifiedTime": "2026-10-14",
-        "section": "Technology & AI"
-      },
-      "twitter": {
-        "card": "summary_large_image",
-        "title": "Tech Leaders to Watch in 2026",
-        "description": "Innovation, people and impact from the tech vanguard.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-tech-leaders.jpg"
-      },
-      "structuredData": {
-        "@context": "https://schema.org",
-        "@type": "PublicationIssue",
-        "name": "Tech Leaders to Watch in 2026: Innovation, People & Impact",
-        "description": "Profiles of technology chiefs and AI pioneers shaping 2026.",
-        "issueNumber": "Tech Frontier 2026",
-        "volumeNumber": "1",
-        "datePublished": "2026-05-01",
-        "dateModified": "2026-10-14",
-        "inLanguage": "en",
-        "numberOfPages": 72,
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-tech-leaders.jpg",
-        "url": "https://www.theempireinsight.com/magazine/tech-leaders-to-watch-2026",
-        "isPartOf": {
-          "@type": "Periodical",
-          "name": "The Empire Insight",
-          "issn": "2834-9121"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "The Empire Insight",
-          "url": "https://www.theempireinsight.com"
-        },
-        "editor": {
-          "@type": "Person",
-          "name": "Sophia Lin",
-          "jobTitle": "Technology Editor"
-        }
-      }
-    },
-    "pdfUrl": "../images/article-pdf&cover/Article No 4.pdf",
-    "featuredArticle": {
-      "id": "alejandro-calle-2026",
-      "url": "article/alejandro-calle-tech-in-a-tux-accessible-tech-support"
-    },
-    "relatedArticles": [
-      {
-        "id": "alejandro-calle-2026",
-        "url": "article/alejandro-calle-tech-in-a-tux-accessible-tech-support"
-      },
-      {
-        "id": "4",
-        "url": "article/metrics-that-matter"
-      }
-    ]
   }
 ]

@@ -25,10 +25,10 @@ document.addEventListener("DOMContentLoaded", () => {
       .catch(() => fetchJson(`../js/${file}`))
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(errorMessage))));
 
-  const articlesPromise = loadJsonWithFallback(
-    "articles.json",
-    "Unable to fetch related articles"
-  );
+  const articleData = window.EmpireArticles;
+  const articlesPromise = articleData
+    ? articleData.fetchArticles({ section: "all" })
+    : Promise.reject(new Error("EmpireArticles helper not loaded"));
 
   const articleUrl = (article, customUrl) => {
     const path = customUrl || `article/${encodeURIComponent(article.slug)}`;
@@ -66,23 +66,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  const isArticlePublished = (article, nowMs = Date.now()) => {
-    if (!article || article.visible === false) return false;
-    const raw = article.publishAt ?? article.scheduledDate ?? article.visibleAfter;
-    if (raw === undefined || raw === null) return true;
-    const trimmed = String(raw).trim();
-    if (!trimmed) return true;
-    const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
-    if (!match) return false;
-    const y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
-    const check = new Date(Date.UTC(y, m - 1, d));
-    if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
-      return false;
-    }
-    const todayStr = new Date(nowMs).toISOString().slice(0, 10);
-    return todayStr >= `${match[1]}-${match[2]}-${match[3]}`;
-  };
-
   /* ---------- related articles (horizontal cards) ---------- */
   function renderRelatedArticles(mag) {
     const section = $("mag-reader-articles");
@@ -98,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (!Array.isArray(articles)) throw new Error("Invalid articles repository");
 
         const byId = new Map(
-          articles.filter((a) => isArticlePublished(a)).map((a) => [String(a.id), a])
+          articles.filter((a) => articleData.isArticlePublished(a)).map((a) => [String(a.id), a])
         );
         const related = mag.relatedArticles
           .map((ref) => (typeof ref === "string" ? { id: ref } : ref))

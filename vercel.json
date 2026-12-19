@@ -21,7 +21,7 @@
       ]
     },
     {
-      "source": "/js/(articles|magazines).json",
+      "source": "/js/(featured-stories|beyond-business|magazines).json",
       "headers": [
         {
           "key": "Cache-Control",

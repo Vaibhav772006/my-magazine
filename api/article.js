@@ -14,6 +14,7 @@
 
 const fs   = require('fs');
 const path = require('path');
+const { isArticlePublished, mergeAndSortArticles } = require('../js/article-data');
 
 const SITE_URL = 'https://www.theempireinsight.com';
 
@@ -28,24 +29,31 @@ function loadArticles() {
     return cachedArticles;
   }
 
-  const candidatePaths = [
-    path.join(__dirname, '..', 'magazine', 'js', 'articles.json'),
-    path.join(__dirname, '..', 'js', 'articles.json'),
-    path.join(__dirname, 'magazine', 'js', 'articles.json'),
-    path.join(__dirname, 'js', 'articles.json'),
-    path.join(process.cwd(), 'magazine', 'js', 'articles.json'),
-    path.join(process.cwd(), 'js', 'articles.json')
+  const candidateJsDirs = [
+    path.join(__dirname, '..', 'magazine', 'js'),
+    path.join(__dirname, '..', 'js'),
+    path.join(__dirname, 'magazine', 'js'),
+    path.join(__dirname, 'js'),
+    path.join(process.cwd(), 'magazine', 'js'),
+    path.join(process.cwd(), 'js')
   ];
 
-  for (const p of candidatePaths) {
-    if (fs.existsSync(p)) {
+  for (const dir of candidateJsDirs) {
+    const featuredPath = path.join(dir, 'featured-stories.json');
+    const beyondPath = path.join(dir, 'beyond-business.json');
+    if (fs.existsSync(featuredPath) || fs.existsSync(beyondPath)) {
       try {
-        const raw = fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, '');
-        cachedArticles = JSON.parse(raw);
+        const featured = fs.existsSync(featuredPath)
+          ? JSON.parse(fs.readFileSync(featuredPath, 'utf8').replace(/^\uFEFF/, ''))
+          : [];
+        const beyond = fs.existsSync(beyondPath)
+          ? JSON.parse(fs.readFileSync(beyondPath, 'utf8').replace(/^\uFEFF/, ''))
+          : [];
+        cachedArticles = mergeAndSortArticles(featured, beyond);
         lastLoadTime = now;
         return cachedArticles;
       } catch (err) {
-        console.error(`Error loading articles from ${p}:`, err);
+        console.error(`Error loading split articles from ${dir}:`, err);
       }
     }
   }
@@ -67,23 +75,6 @@ function escapeAttr(str) {
     .replace(/"/g, '&quot;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;');
-}
-
-function isArticlePublished(article, nowMs = Date.now()) {
-  if (!article || article.visible === false) return false;
-  const raw = article.publishAt ?? article.scheduledDate ?? article.visibleAfter;
-  if (raw === undefined || raw === null) return true;
-  const trimmed = String(raw).trim();
-  if (!trimmed) return true;
-  const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
-  if (!match) return false;
-  const y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
-  const check = new Date(Date.UTC(y, m - 1, d));
-  if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
-    return false;
-  }
-  const todayStr = new Date(nowMs).toISOString().slice(0, 10);
-  return todayStr >= `${match[1]}-${match[2]}-${match[3]}`;
 }
 
 function formatDate(dateStr) {

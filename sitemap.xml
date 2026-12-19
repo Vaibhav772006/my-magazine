@@ -140,7 +140,37 @@
     <priority>0.80</priority>
   </url>
 
-  <!-- Published Articles (47 stories) -->
+  <!-- Published Articles (52 stories) -->
+  <url>
+    <loc>https://www.theempireinsight.com/article/christmas-travel-december-23-busiest-day-best-times-to-drive-and-fly-2026</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/dubai-new-years-eve-2027-fireworks-concerts-road-closures-and-where-to-watch</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/santa-claus-rally-2026-can-wall-street-rebound-before-year-end</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/bank-of-england-holds-rates-at-4-what-it-means-for-uk-mortgages-and-savings</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/christmas-week-storm-2026-which-us-states-are-at-risk-and-how-to-protect-your-travel-plans</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
   <url>
     <loc>https://www.theempireinsight.com/article/dr-zarine-manchanda-where-compassion-meets-commerce-mumbai</loc>
     <lastmod>2026-12-15</lastmod>
@@ -322,6 +352,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://www.theempireinsight.com/article/from-career-ambition-to-achievement-strategic-coaching-purposeful-action</loc>
+    <lastmod>2026-10-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://www.theempireinsight.com/article/phyllis-j-wright-unwritten-rules-of-career-advancement-wisdom-in-action-coaching</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -330,18 +366,6 @@
   <url>
     <loc>https://www.theempireinsight.com/article/the-power-of-career-coaching-transforming-professional-potential-into-purpose</loc>
     <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.theempireinsight.com/article/from-career-ambition-to-achievement-strategic-coaching-purposeful-action</loc>
-    <lastmod>2026-10-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.theempireinsight.com/article/alejandro-calle-tech-in-a-tux-accessible-tech-support</loc>
-    <lastmod>2026-10-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -382,32 +406,26 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.theempireinsight.com/article/how-digital-transformation-is-changing-modern-businesses</loc>
-    <lastmod>2026-10-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.theempireinsight.com/article/eman-mohammed-al-mannai-infracorp-inspiring-female-personality-2026</loc>
     <lastmod>2026-10-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.theempireinsight.com/article/empower-to-elevate</loc>
-    <lastmod>2026-08-15</lastmod>
+    <loc>https://www.theempireinsight.com/article/how-digital-transformation-is-changing-modern-businesses</loc>
+    <lastmod>2026-10-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.theempireinsight.com/article/performance-cultures-start-with-people</loc>
-    <lastmod>2026-08-28</lastmod>
+    <loc>https://www.theempireinsight.com/article/alejandro-calle-tech-in-a-tux-accessible-tech-support</loc>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.theempireinsight.com/article/unlocking-human-potential</loc>
-    <lastmod>2026-09-10</lastmod>
+    <loc>https://www.theempireinsight.com/article/from-stability-to-agility</loc>
+    <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -418,8 +436,20 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.theempireinsight.com/article/from-stability-to-agility</loc>
-    <lastmod>2026-10-02</lastmod>
+    <loc>https://www.theempireinsight.com/article/unlocking-human-potential</loc>
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/performance-cultures-start-with-people</loc>
+    <lastmod>2026-08-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/empower-to-elevate</loc>
+    <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>

@@ -38,23 +38,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  const isArticlePublished = (article, nowMs = Date.now()) => {
-    if (!article || article.visible === false) return false;
-    const raw = article.publishAt ?? article.scheduledDate ?? article.visibleAfter;
-    if (raw === undefined || raw === null) return true;
-    const trimmed = String(raw).trim();
-    if (!trimmed) return true;
-    const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
-    if (!match) return false;
-    const y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
-    const check = new Date(Date.UTC(y, m - 1, d));
-    if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
-      return false;
-    }
-    const todayStr = new Date(nowMs).toISOString().slice(0, 10);
-    return todayStr >= `${match[1]}-${match[2]}-${match[3]}`;
-  };
-
   const isMatchingSection = (article, sec) => {
     if (!sec || sec === "all") return true;
     const aSec = String(article.section || "").toLowerCase().trim();
@@ -67,21 +50,20 @@ document.addEventListener("DOMContentLoaded", () => {
     return true;
   };
 
-  const fetchJson = (p) => fetch(new URL(p, document.baseURI));
-  (fetchJson("/js/articles.json").then(r => r.ok ? r : Promise.reject()))
-    .catch(() => fetchJson("js/articles.json"))
-    .catch(() => fetchJson("../js/articles.json"))
-    .then(res => {
-      if (!res.ok) throw new Error("Could not load articles");
-      return res.json();
-    })
+  const articleData = window.EmpireArticles;
+  if (!articleData) {
+    console.warn("EmpireArticles helper not loaded");
+    return;
+  }
+
+  articleData.fetchArticles({ section: targetSection })
     .then(data => {
       if (!Array.isArray(data) || data.length === 0) {
         return;
       }
 
       const visibleData = data
-        .filter(a => isArticlePublished(a))
+        .filter(a => articleData.isArticlePublished(a))
         .filter(a => isMatchingSection(a, targetSection));
 
       // Update count badge if present

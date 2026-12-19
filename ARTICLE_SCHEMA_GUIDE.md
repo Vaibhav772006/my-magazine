@@ -1,30 +1,30 @@
 # Centralized Article Architecture & Bulk Upload Guide
 
-This website uses a **centralized JSON architecture** (`magazine/js/articles.json`) to manage all editorial stories, executive profiles, cover stories, and homepage features without needing a backend database or build step.
+This website uses a **two-file JSON architecture** to keep editorial stories easy to manage without needing a backend database:
+- `magazine/js/featured-stories.json` — Featured Stories (`article.html`)
+- `magazine/js/beyond-business.json` — Beyond Business articles (`beyond-business.html`)
 
 ---
 
 ## 1. How the Article System Works
 
 ```
-                        ┌────────────────────────┐
-                        │   js/articles.json     │
-                        │  (Single Source of     │
-                        │        Truth)          │
-                        └──────────┬─────────────┘
-                                   │
-         ┌─────────────────────────┼────────────────────────┐
-         ▼                         ▼                        ▼
-┌───────────────────┐    ┌───────────────────┐    ┌───────────────────┐
-│ pages/index.html  │    │ pages/article.html│    │ pages/article-    │
-│(Featured Stories  │    │(All Stories Grid  │    │    view.html      │
-│     Section)      │    │  + Live Counter)  │    │(Full Reading View)│
-└───────────────────┘    └───────────────────┘    └───────────────────┘
+        ┌─────────────────────────────┐   ┌─────────────────────────────┐
+        │ js/featured-stories.json    │   │ js/beyond-business.json     │
+        └──────────────┬──────────────┘   └──────────────┬──────────────┘
+                       └────────────────┬────────────────┘
+                                        ▼
+         ┌──────────────────────────────┼───────────────────────────────┐
+         ▼                              ▼                               ▼
+┌───────────────────┐       ┌───────────────────────┐       ┌───────────────────┐
+│    index.html     │       │ article.html &        │       │ /article/:slug    │
+│(Newest Across Both│       │ beyond-business.html  │       │(Full Reading View)│
+└───────────────────┘       └───────────────────────┘       └───────────────────┘
 ```
 
-When you add or update an article in `js/articles.json`:
-1. **Homepage (`index.html`)**: Automatically displays the newest article as the flagship hero feature in the "Featured Stories" section, and updates the sidebar stories dynamically.
-2. **All Articles Archive (`article.html`)**: Instantly adds the story to the grid, displays its cover, category pill, reading time, published date, and auto-updates the article count badge.
+When you add or update an article in `js/featured-stories.json` or `js/beyond-business.json`:
+1. **Homepage (`index.html`)**: Automatically displays the newest article across both files as the flagship hero feature in the "Featured Stories" section, and updates the sidebar stories dynamically.
+2. **Archive Pages (`article.html` & `beyond-business.html`)**: Each archive reads cleanly from its own JSON file (`featured-stories.json` or `beyond-business.json`), adds new cards, and auto-updates the article count badge.
 3. **Reading Experience (`/article/YOUR_SLUG`)**:
    - Shows the **full, uncropped vertical magazine cover** framed as an official cover feature.
    - Renders the executive byline, reading time, author, and date.
@@ -39,7 +39,7 @@ When you add or update an article in `js/articles.json`:
 
 ## 2. Standard Article Schema Reference
 
-Each object inside the `js/articles.json` array supports the following fields:
+Each object inside `js/featured-stories.json` or `js/beyond-business.json` supports the following fields:
 
 | Field | Type | Required | Description | Example |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@ Each object inside the `js/articles.json` array supports the following fields:
 
 ## 3. Quick Copy-Paste Template for Adding a New Article
 
-To add an article, open `magazine/js/articles.json` and paste this block at the top of the array:
+To add an article, open `magazine/js/featured-stories.json` (for Featured Stories) or `magazine/js/beyond-business.json` (for Beyond Business) and paste this block at the top of the array (`section` is filled automatically based on whichever file you add it to):
 
 ```json
 [
@@ -123,7 +123,9 @@ To add an article, open `magazine/js/articles.json` and paste this block at the 
 ## 4. How to Upload in Bulk (and Schedule Future Releases)
 
 1. **Place your images** inside `magazine/images/articles/featured/` (for Featured Stories), `magazine/images/articles/beyond-business/` (for Beyond Business articles), and `magazine/images/articles/gallery/` (for inline photos).
-2. Open `magazine/js/articles.json`.
+2. Open the matching JSON file:
+   - `magazine/js/featured-stories.json` for Featured Stories (`article.html`)
+   - `magazine/js/beyond-business.json` for Beyond Business (`beyond-business.html`)
 3. Add as many article objects as you want to the JSON array.
 4. **Optional — Schedule articles for a future date**:
    - Add `"publishAt": "2026-12-25"` (simple `YYYY-MM-DD` date, no time or timezone needed) to any article object.

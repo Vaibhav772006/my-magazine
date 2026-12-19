@@ -9,34 +9,17 @@
 const fs   = require('fs');
 const path = require('path');
 
-const ROOT = fs.existsSync(path.join(__dirname, 'js', 'articles.json'))
+const ROOT = fs.existsSync(path.join(__dirname, 'js', 'featured-stories.json'))
   ? __dirname
-  : (fs.existsSync(path.join(__dirname, 'magazine', 'js', 'articles.json'))
+  : (fs.existsSync(path.join(__dirname, 'magazine', 'js', 'featured-stories.json'))
       ? path.join(__dirname, 'magazine')
       : __dirname);
 
 const SITE_URL = 'https://www.theempireinsight.com';
-
-function isArticlePublished(article, nowMs = Date.now()) {
-  if (!article || article.visible === false) return false;
-  const raw = article.publishAt ?? article.scheduledDate ?? article.visibleAfter;
-  if (raw === undefined || raw === null) return true;
-  const trimmed = String(raw).trim();
-  if (!trimmed) return true;
-  const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
-  if (!match) return false;
-  const y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
-  const check = new Date(Date.UTC(y, m - 1, d));
-  if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
-    return false;
-  }
-  const todayStr = new Date(nowMs).toISOString().slice(0, 10);
-  return todayStr >= `${match[1]}-${match[2]}-${match[3]}`;
-}
+const { isArticlePublished, loadAllArticlesSync } = require(path.join(ROOT, 'js', 'article-data.js'));
 
 // ── 1. Read Data ──────────────────────────────────────────────────────────────
-const articles = JSON.parse(fs.readFileSync(path.join(ROOT, 'js', 'articles.json'), 'utf8').replace(/^\uFEFF/, ''))
-  .filter(a => isArticlePublished(a));
+const { featured: rawFeatured, beyond: rawBeyond, published: articles } = loadAllArticlesSync(ROOT);
 
 const magazines = JSON.parse(fs.readFileSync(path.join(ROOT, 'js', 'magazines.json'), 'utf8').replace(/^\uFEFF/, ''))
   .filter(m => m.visible !== false);
@@ -135,7 +118,7 @@ function injectNavAndFooter(filePath) {
 }
 
 // ── 3. Pre-render article.html (Featured Stories) ─────────────────────────────
-const featuredArticles = articles.filter(a => a.section === 'featured-stories');
+const featuredArticles = rawFeatured.filter(a => isArticlePublished(a));
 const articleHtmlPath = path.join(ROOT, 'article.html');
 if (fs.existsSync(articleHtmlPath)) {
   let articleHtml = fs.readFileSync(articleHtmlPath, 'utf8');
@@ -192,7 +175,7 @@ if (fs.existsSync(articleHtmlPath)) {
 }
 
 // ── 3b. Pre-render beyond-business.html ───────────────────────────────────────
-const beyondArticles = articles.filter(a => a.section === 'beyond-business');
+const beyondArticles = rawBeyond.filter(a => isArticlePublished(a));
 const beyondHtmlPath = path.join(ROOT, 'beyond-business.html');
 if (fs.existsSync(beyondHtmlPath)) {
   let beyondHtml = fs.readFileSync(beyondHtmlPath, 'utf8');

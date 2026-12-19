@@ -11,34 +11,16 @@ const path = require('path');
 const SITE_URL = 'https://www.theempireinsight.com';
 const today    = new Date().toISOString().split('T')[0];
 
-const ROOT = fs.existsSync(path.join(__dirname, 'js', 'articles.json'))
+const ROOT = fs.existsSync(path.join(__dirname, 'js', 'featured-stories.json'))
   ? __dirname
-  : (fs.existsSync(path.join(__dirname, 'magazine', 'js', 'articles.json'))
+  : (fs.existsSync(path.join(__dirname, 'magazine', 'js', 'featured-stories.json'))
       ? path.join(__dirname, 'magazine')
       : __dirname);
 
-const articlesPath  = path.join(ROOT, 'js', 'articles.json');
 const magazinesPath = path.join(ROOT, 'js', 'magazines.json');
+const { loadAllArticlesSync } = require(path.join(ROOT, 'js', 'article-data.js'));
 
-function isArticlePublished(article, nowMs = Date.now()) {
-  if (!article || article.visible === false) return false;
-  const raw = article.publishAt ?? article.scheduledDate ?? article.visibleAfter;
-  if (raw === undefined || raw === null) return true;
-  const trimmed = String(raw).trim();
-  if (!trimmed) return true;
-  const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
-  if (!match) return false;
-  const y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
-  const check = new Date(Date.UTC(y, m - 1, d));
-  if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
-    return false;
-  }
-  const todayStr = new Date(nowMs).toISOString().slice(0, 10);
-  return todayStr >= `${match[1]}-${match[2]}-${match[3]}`;
-}
-
-const articles = JSON.parse(fs.readFileSync(articlesPath, 'utf8').replace(/^\uFEFF/, ''))
-  .filter(a => isArticlePublished(a));
+const { published: articles } = loadAllArticlesSync(ROOT);
 
 const magazines = JSON.parse(fs.readFileSync(magazinesPath, 'utf8').replace(/^\uFEFF/, ''))
   .filter(m => m.visible !== false);

@@ -17,9 +17,26 @@ const ROOT = fs.existsSync(path.join(__dirname, 'js', 'articles.json'))
 
 const SITE_URL = 'https://www.theempireinsight.com';
 
+function isArticlePublished(article, nowMs = Date.now()) {
+  if (!article || article.visible === false) return false;
+  const raw = article.publishAt ?? article.scheduledDate ?? article.visibleAfter;
+  if (raw === undefined || raw === null) return true;
+  const trimmed = String(raw).trim();
+  if (!trimmed) return true;
+  const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
+  if (!match) return false;
+  const y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
+  const check = new Date(Date.UTC(y, m - 1, d));
+  if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
+    return false;
+  }
+  const todayStr = new Date(nowMs).toISOString().slice(0, 10);
+  return todayStr >= `${match[1]}-${match[2]}-${match[3]}`;
+}
+
 // ── 1. Read Data ──────────────────────────────────────────────────────────────
 const articles = JSON.parse(fs.readFileSync(path.join(ROOT, 'js', 'articles.json'), 'utf8').replace(/^\uFEFF/, ''))
-  .filter(a => a.visible !== false);
+  .filter(a => isArticlePublished(a));
 
 const magazines = JSON.parse(fs.readFileSync(path.join(ROOT, 'js', 'magazines.json'), 'utf8').replace(/^\uFEFF/, ''))
   .filter(m => m.visible !== false);
@@ -94,8 +111,8 @@ function injectNavAndFooter(filePath) {
     if (nextSectionMatch) {
       const navEndIdx = navStartIdx + nextSectionMatch.index;
       html = html.slice(0, navStartIdx) +
-        `<div id="navbar-placeholder">\n${navbarHtml}\n</div>\n` +
-        html.slice(navEndIdx);
+        `<div id="navbar-placeholder">\n${navbarHtml}\n</div>\n\n` +
+        html.slice(navEndIdx).replace(/^\s+/, '  ');
     }
   }
 
@@ -109,8 +126,8 @@ function injectNavAndFooter(filePath) {
     if (nextScriptMatch) {
       const footerEndIdx = footerStartIdx + nextScriptMatch.index;
       html = html.slice(0, footerStartIdx) +
-        `<div id="footer-placeholder">\n${footerHtml}\n</div>\n` +
-        html.slice(footerEndIdx);
+        `<div id="footer-placeholder">\n${footerHtml}\n</div>\n\n` +
+        html.slice(footerEndIdx).replace(/^\s+/, '  ');
     }
   }
 
@@ -164,7 +181,7 @@ if (fs.existsSync(articleHtmlPath)) {
 
   const articlesContainerRegex = /(<div class="ed-stories-grid" id="articles-container"[^>]*>)[\s\S]*?(<\/div>\s*<\/main>)/;
   if (articlesContainerRegex.test(articleHtml)) {
-    articleHtml = articleHtml.replace(/<\/main>[\s\S]*?(?=\s*<footer)/, '</main>\n');
+    articleHtml = articleHtml.replace(/<\/main>\s*(?:<div id=["']footer-placeholder["']>\s*)?(?:<!-- Footer Pre-CTA Strip -->\s*)?(?=<footer)/, '</main>\n\n  <div id="footer-placeholder">\n<!-- Footer Pre-CTA Strip -->\n');
     articleHtml = articleHtml.replace(
       articlesContainerRegex,
       (match, openingTag, closingTags) => `${openingTag}\n${articleCardsHtml}\n    ${closingTags}`
@@ -214,7 +231,7 @@ if (fs.existsSync(beyondHtmlPath)) {
 
   const articlesContainerRegex = /(<div class="ed-stories-grid" id="articles-container"[^>]*>)[\s\S]*?(<\/div>\s*<\/main>)/;
   if (articlesContainerRegex.test(beyondHtml)) {
-    beyondHtml = beyondHtml.replace(/<\/main>[\s\S]*?(?=\s*<footer)/, '</main>\n');
+    beyondHtml = beyondHtml.replace(/<\/main>\s*(?:<div id=["']footer-placeholder["']>\s*)?(?:<!-- Footer Pre-CTA Strip -->\s*)?(?=<footer)/, '</main>\n\n  <div id="footer-placeholder">\n<!-- Footer Pre-CTA Strip -->\n');
     beyondHtml = beyondHtml.replace(
       articlesContainerRegex,
       (match, openingTag, closingTags) => `${openingTag}\n${beyondCardsHtml}\n    ${closingTags}`

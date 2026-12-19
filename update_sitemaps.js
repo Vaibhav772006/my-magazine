@@ -20,8 +20,25 @@ const ROOT = fs.existsSync(path.join(__dirname, 'js', 'articles.json'))
 const articlesPath  = path.join(ROOT, 'js', 'articles.json');
 const magazinesPath = path.join(ROOT, 'js', 'magazines.json');
 
+function isArticlePublished(article, nowMs = Date.now()) {
+  if (!article || article.visible === false) return false;
+  const raw = article.publishAt ?? article.scheduledDate ?? article.visibleAfter;
+  if (raw === undefined || raw === null) return true;
+  const trimmed = String(raw).trim();
+  if (!trimmed) return true;
+  const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
+  if (!match) return false;
+  const y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
+  const check = new Date(Date.UTC(y, m - 1, d));
+  if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
+    return false;
+  }
+  const todayStr = new Date(nowMs).toISOString().slice(0, 10);
+  return todayStr >= `${match[1]}-${match[2]}-${match[3]}`;
+}
+
 const articles = JSON.parse(fs.readFileSync(articlesPath, 'utf8').replace(/^\uFEFF/, ''))
-  .filter(a => a.visible !== false);
+  .filter(a => isArticlePublished(a));
 
 const magazines = JSON.parse(fs.readFileSync(magazinesPath, 'utf8').replace(/^\uFEFF/, ''))
   .filter(m => m.visible !== false);

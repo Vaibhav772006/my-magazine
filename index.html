@@ -124,39 +124,6 @@
 </div>
 </div>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
   <section class="ed-hero" id="ed-hero" aria-label="Featured Editions Showcase">
     <div class="ed-hero-inner">
 
@@ -694,61 +661,112 @@
 </footer>
 </div>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
   <script defer src="js/include-nav-footer.js"></script>
 
   <script>
-  /* Keep manually curated featured cards aligned with article visibility. */
-  (function filterHiddenFeaturedArticles() {
+  /* Keep homepage featured cards aligned with article visibility & scheduled publish dates. */
+  (function syncFeaturedArticles() {
+    function isArticlePublished(article, nowMs) {
+      if (!article || article.visible === false) return false;
+      var raw = article.publishAt !== undefined ? article.publishAt
+        : (article.scheduledDate !== undefined ? article.scheduledDate : article.visibleAfter);
+      if (raw === undefined || raw === null) return true;
+      var trimmed = String(raw).trim();
+      if (!trimmed) return true;
+      var match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
+      if (!match) return false;
+      var y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
+      var check = new Date(Date.UTC(y, m - 1, d));
+      if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
+        return false;
+      }
+      var todayStr = new Date(nowMs).toISOString().slice(0, 10);
+      return todayStr >= (match[1] + '-' + match[2] + '-' + match[3]);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function safeCoverPath(cover) {
+      if (!cover) return 'images/articles/beyond-business/article1.jpg';
+      var trimmed = String(cover).trim();
+      if (/^(?:https?:)?\/\//i.test(trimmed) || trimmed.indexOf('data:') === 0) return trimmed;
+      return trimmed
+        .replace(/^(\.\.\/)+/, '')
+        .replace(/^\/+/, '')
+        .replace(/^magazine\//, '')
+        .replace(/article-pdf&cover/g, 'article-pdf%26cover');
+    }
+
     fetch('js/articles.json')
       .then(function(response) {
         if (!response.ok) throw new Error('Unable to load article visibility');
         return response.json();
       })
       .then(function(articles) {
-        var visibility = {};
-        articles.forEach(function(article) {
-          visibility[String(article.id)] = article.visible !== false;
-          if (article.slug) visibility[article.slug] = article.visible !== false;
-        });
+        if (!Array.isArray(articles)) return;
+        var nowMs = Date.now();
+        var published = articles.filter(function(a) { return isArticlePublished(a, nowMs); });
+        var grid = document.getElementById('features-grid');
+        if (!grid) return;
 
-        document.querySelectorAll('[data-article-id]').forEach(function(card) {
-          if (visibility[card.getAttribute('data-article-id')] === false) {
-            card.remove();
-          }
-        });
+        var topFive = published.slice(0, 5);
+        var currentCards = Array.prototype.slice.call(grid.querySelectorAll('[data-article-id]'));
+        var currentIds = currentCards.map(function(el) { return el.getAttribute('data-article-id'); });
+        var expectedIds = topFive.map(function(a) { return String(a.id); });
+
+        if (currentIds.length === expectedIds.length &&
+            currentIds.every(function(id, idx) { return id === expectedIds[idx]; })) {
+          return;
+        }
+
+        if (topFive.length === 0) {
+          currentCards.forEach(function(card) { card.remove(); });
+          return;
+        }
+
+        var mainArt = topFive[0];
+        var sideArts = topFive.slice(1, 5);
+        var mainLink = '/article/' + encodeURIComponent(mainArt.slug);
+        var mainCover = escapeHtml(safeCoverPath(mainArt.cover));
+        var mainTitle = escapeHtml(mainArt.title);
+        var mainCat = escapeHtml(mainArt.category || 'Executive Insight');
+        var mainSub = escapeHtml(mainArt.subtitle || '');
+        var mainExc = escapeHtml(mainArt.excerpt || mainArt.subtitle || '');
+
+        var sideHtml = sideArts.map(function(art) {
+          var link = '/article/' + encodeURIComponent(art.slug);
+          var cover = escapeHtml(safeCoverPath(art.cover));
+          var title = escapeHtml(art.title);
+          var cat = escapeHtml(art.category || 'Insight');
+          var sub = escapeHtml(art.subtitle || art.excerpt || '');
+          return '<a href="' + link + '" class="ed-feature-row" data-article-id="' + escapeHtml(art.id) + '">' +
+            '<img class="ed-feature-row-img" src="' + cover + '" alt="' + title + '" loading="lazy" />' +
+            '<div class="ed-feature-row-body">' +
+              '<span class="ed-feature-row-cat">' + cat + '</span>' +
+              '<p class="ed-feature-row-title">' + title + '</p>' +
+              '<p class="ed-feature-row-sub">' + sub + '</p>' +
+            '</div>' +
+          '</a>';
+        }).join('');
+
+        grid.innerHTML =
+          '<a href="' + mainLink + '" class="ed-feature-main" data-article-id="' + escapeHtml(mainArt.id) + '" aria-label="Read: ' + mainTitle + '">' +
+            '<img class="ed-feature-main-img" src="' + mainCover + '" alt="' + mainTitle + '" loading="lazy" />' +
+            '<span class="ed-cat-tag">' + mainCat + '</span>' +
+            '<h3 class="ed-feature-main-title">' + mainTitle + '</h3>' +
+            (mainSub ? '<p class="ed-feature-main-sub">' + mainSub + '</p>' : '') +
+            (mainExc ? '<p class="ed-feature-excerpt">' + mainExc + '</p>' : '') +
+            '<div class="ed-feature-footer">' +
+              '<span class="ed-read-link">Read Article <i class="fas fa-arrow-right" style="font-size:0.6rem"></i></span>' +
+            '</div>' +
+          '</a>' +
+          '<div class="ed-features-sidebar" id="features-sidebar">' + sideHtml + '</div>';
       })
       .catch(function(error) {
         console.error('Could not apply article visibility:', error);

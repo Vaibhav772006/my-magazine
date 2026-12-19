@@ -53,7 +53,9 @@ Each object inside the `js/articles.json` array supports the following fields:
 | `leader` | string | Optional | Featured executive / leader name | `"Alejandro Calle"` |
 | `leaderRole` | string | Optional | Executive title & organization | `"Founder & CEO, Tech In A Tux"` |
 | `location` | string | Optional | City / Region of operation | `"City, Province, Canada"` |
-| `publishedDate`| string (ISO)| **Yes** | ISO-8601 publication date | `"2026-10-14"` |
+| `publishedDate`| string (ISO)| **Yes** | ISO-8601 publication date displayed on the article | `"2026-10-14"` |
+| `publishAt`    | string (Date)| Optional | Scheduled go-live date (`YYYY-MM-DD`). Compared purely by calendar date (no timezone needed). Hidden everywhere before this date (`visible: false` always overrides) | `"2026-12-25"` |
+| `visible`      | boolean | Optional | Manual visibility override (`false` hides immediately; defaults to `true`) | `true` or `false` |
 | `readingTime`| string | Optional | Estimated reading duration | `"8 min read"` |
 | `featured` | boolean | Optional | Sets as premier story | `true` or `false` |
 | `cover` | string | **Yes** | Path to the cover image (vertical or horizontal) | `"images/articles/featured/alejandro-calle-cover.jpg"` |
@@ -118,12 +120,16 @@ To add an article, open `magazine/js/articles.json` and paste this block at the 
 
 ---
 
-## 4. How to Upload in Bulk
+## 4. How to Upload in Bulk (and Schedule Future Releases)
 
 1. **Place your images** inside `magazine/images/articles/featured/` (for Featured Stories), `magazine/images/articles/beyond-business/` (for Beyond Business articles), and `magazine/images/articles/gallery/` (for inline photos).
 2. Open `magazine/js/articles.json`.
 3. Add as many article objects as you want to the JSON array.
-4. That's it!
-   - Every article is immediately readable at `/article/YOUR_SLUG`.
-   - The archive page `article.html` automatically renders all articles and updates the total counter.
-   - The homepage `index.html` automatically presents the latest article in the featured hero spotlight.
+4. **Optional — Schedule articles for a future date**:
+   - Add `"publishAt": "2026-12-25"` (simple `YYYY-MM-DD` date, no time or timezone needed) to any article object.
+   - Before that date, the article is completely hidden from the homepage, archive pages, related stories, static HTML (`article/<slug>`), `sitemap.xml`, and `/article/<slug>` (returns HTTP 404 with `noindex, nofollow` and `no-store` cache headers so search engines never index it early).
+   - When that date arrives, the scheduled GitHub Action (`.github/workflows/scheduled-publish.yml`) automatically runs `node build.js` and updates the static HTML pages + `sitemap.xml` (triggering Vercel to deploy pure static files, no database or external backend required; `/api/article` on Vercel also unlocks the article page immediately on that date before the rebuild finishes).
+5. Publish!
+   - Every currently-published article is immediately readable at `/article/YOUR_SLUG`.
+   - The archive page `article.html` automatically renders all published articles and updates the total counter.
+   - The homepage `index.html` automatically presents the latest published article in the featured hero spotlight.

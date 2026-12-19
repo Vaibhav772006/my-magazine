@@ -1,0 +1,44 @@
+name: Scheduled Article Publish & SEO Build
+
+on:
+  schedule:
+    # Run daily right after date rollover (00:05 UTC) and every 6 hours to publish any scheduled articles whose publishAt date has arrived
+    - cron: "5 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-scheduled-articles:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Rebuild static articles, pages, and sitemap
+        run: node build.js
+
+      - name: Check for newly published or updated content
+        id: changes
+        run: |
+          if git status --porcelain -- index.html article.html beyond-business.html magazine.html article/ articles/ magazine/ | grep -q .; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            git checkout -- sitemap.xml
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push newly published articles
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html article.html beyond-business.html magazine.html article/ articles/ magazine/ sitemap.xml
+          git commit -m "Publish scheduled articles and update sitemap"
+          git push

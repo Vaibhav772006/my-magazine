@@ -69,6 +69,23 @@ function escapeAttr(str) {
     .replace(/>/g, '&gt;');
 }
 
+function isArticlePublished(article, nowMs = Date.now()) {
+  if (!article || article.visible === false) return false;
+  const raw = article.publishAt ?? article.scheduledDate ?? article.visibleAfter;
+  if (raw === undefined || raw === null) return true;
+  const trimmed = String(raw).trim();
+  if (!trimmed) return true;
+  const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
+  if (!match) return false;
+  const y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
+  const check = new Date(Date.UTC(y, m - 1, d));
+  if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
+    return false;
+  }
+  const todayStr = new Date(nowMs).toISOString().slice(0, 10);
+  return todayStr >= `${match[1]}-${match[2]}-${match[3]}`;
+}
+
 function formatDate(dateStr) {
   if (!dateStr) return '';
   try {
@@ -799,7 +816,7 @@ function renderArticlePage(article, allArticles) {
     : '';
 
   // Sidebar stories
-  const otherStories = (allArticles || []).filter(a => a.id !== article.id && a.visible !== false).slice(0, 5);
+  const otherStories = (allArticles || []).filter(a => a.id !== article.id && isArticlePublished(a)).slice(0, 5);
   const sidebarHtml = otherStories.map(a => {
     const sCover = resolveAssetPath(a.cover) || '/images/articles/beyond-business/article1.jpg';
     return `
@@ -1190,7 +1207,7 @@ function renderNotFoundPage(slug) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Article Not Found | The Empire Insight</title>
-  <meta name="robots" content="noindex, follow" />
+  <meta name="robots" content="noindex, nofollow" />
   <base href="/" />
   <link rel="stylesheet" href="/css/style.css" />
   <style>
@@ -1229,7 +1246,7 @@ module.exports = function handler(req, res) {
 
     const target = decodeURIComponent(slug).toLowerCase().trim().replace(/\.html$/i, '');
     const articles = loadArticles();
-    const visibleArticles = articles.filter(a => a.visible !== false);
+    const visibleArticles = articles.filter(a => isArticlePublished(a));
 
     const article = visibleArticles.find(a =>
       (a.slug && a.slug.toLowerCase().trim() === target) ||
@@ -1239,6 +1256,10 @@ module.exports = function handler(req, res) {
     if (!article) {
       res.statusCode = 404;
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
+      res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+      res.setHeader('Cache-Control', 'private, no-store, max-age=0, must-revalidate');
+      res.setHeader('CDN-Cache-Control', 'no-store');
+      res.setHeader('Vercel-CDN-Cache-Control', 'no-store');
       return res.end(renderNotFoundPage(slug));
     }
 

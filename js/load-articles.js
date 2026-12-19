@@ -38,6 +38,23 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  const isArticlePublished = (article, nowMs = Date.now()) => {
+    if (!article || article.visible === false) return false;
+    const raw = article.publishAt ?? article.scheduledDate ?? article.visibleAfter;
+    if (raw === undefined || raw === null) return true;
+    const trimmed = String(raw).trim();
+    if (!trimmed) return true;
+    const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
+    if (!match) return false;
+    const y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
+    const check = new Date(Date.UTC(y, m - 1, d));
+    if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
+      return false;
+    }
+    const todayStr = new Date(nowMs).toISOString().slice(0, 10);
+    return todayStr >= `${match[1]}-${match[2]}-${match[3]}`;
+  };
+
   const isMatchingSection = (article, sec) => {
     if (!sec || sec === "all") return true;
     const aSec = String(article.section || "").toLowerCase().trim();
@@ -64,7 +81,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       const visibleData = data
-        .filter(a => a.visible !== false)
+        .filter(a => isArticlePublished(a))
         .filter(a => isMatchingSection(a, targetSection));
 
       // Update count badge if present
@@ -74,6 +91,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
 
       if (visibleData.length === 0) {
+        container.innerHTML = "";
         return;
       }
 

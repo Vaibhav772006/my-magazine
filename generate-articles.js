@@ -45,9 +45,27 @@ function escapeAttr(str) {
   return (str || '').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
+function isArticlePublished(article, nowMs = Date.now()) {
+  if (!article || article.visible === false) return false;
+  const raw = article.publishAt ?? article.scheduledDate ?? article.visibleAfter;
+  if (raw === undefined || raw === null) return true;
+  const trimmed = String(raw).trim();
+  if (!trimmed) return true;
+  const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})(?:$|T)/);
+  if (!match) return false;
+  const y = Number(match[1]), m = Number(match[2]), d = Number(match[3]);
+  const check = new Date(Date.UTC(y, m - 1, d));
+  if (check.getUTCFullYear() !== y || check.getUTCMonth() + 1 !== m || check.getUTCDate() !== d) {
+    return false;
+  }
+  const todayStr = new Date(nowMs).toISOString().slice(0, 10);
+  return todayStr >= `${match[1]}-${match[2]}-${match[3]}`;
+}
+
 // ── Read articles ─────────────────────────────────────────────────────────────
-const articles = JSON.parse(fs.readFileSync(JSON_SRC, 'utf8').replace(/^\uFEFF/, ''));
-const visible  = articles.filter(a => a.visible !== false);
+const articles    = JSON.parse(fs.readFileSync(JSON_SRC, 'utf8').replace(/^\uFEFF/, ''));
+const visible     = articles.filter(a => isArticlePublished(a));
+const unpublished = articles.filter(a => !isArticlePublished(a));
 
 // ── Complete Scoped Stylesheet for Articles ────────────────────────────────────
 const ARTICLE_CSS = `
@@ -985,7 +1003,22 @@ const ARTICLES_DIR = path.join(ROOT, 'articles');
 if (!fs.existsSync(ARTICLE_DIR))  fs.mkdirSync(ARTICLE_DIR, { recursive: true });
 if (!fs.existsSync(ARTICLES_DIR)) fs.mkdirSync(ARTICLES_DIR, { recursive: true });
 
-console.log(`\nGenerating pre-rendered static HTML articles for ${visible.length} stories...`);
+// Remove static pages for any hidden or future-scheduled articles so they aren't exposed early
+unpublished.forEach(article => {
+  if (!article.slug) return;
+  const slugDir = path.join(ARTICLE_DIR, article.slug);
+  const flatFile = path.join(ARTICLES_DIR, `${article.slug}.html`);
+  if (fs.existsSync(slugDir)) {
+    fs.rmSync(slugDir, { recursive: true, force: true });
+    console.log(`  - Removed unpublished static dir [article/${article.slug}]`);
+  }
+  if (fs.existsSync(flatFile)) {
+    fs.unlinkSync(flatFile);
+    console.log(`  - Removed unpublished static file [articles/${article.slug}.html]`);
+  }
+});
+
+console.log(`\nGenerating pre-rendered static HTML articles for ${visible.length} stories (${unpublished.length} hidden/scheduled)...`);
 
 visible.forEach(article => {
   const slug = article.slug;
@@ -1020,6 +1053,14 @@ targetSitemaps.forEach(smPath => {
       const entry = `  <url>\n    <loc>${canonical}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.85</priority>\n  </url>\n`;
       sm = sm.replace('</urlset>', entry + '</urlset>');
     }
+  });
+
+  // Remove any hidden or future-scheduled article URLs from sitemap
+  unpublished.forEach(a => {
+    if (!a.slug) return;
+    const escapedSlug = a.slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const urlBlockRegex = new RegExp(`\\s*<url>\\s*<loc>https:\\/\\/www\\.theempireinsight\\.com\\/article\\/${escapedSlug}<\\/loc>[\\s\\S]*?<\\/url>`, 'g');
+    sm = sm.replace(urlBlockRegex, '');
   });
 
   // Clean out any old unwanted non-canonical URLs like /magazine/articles/

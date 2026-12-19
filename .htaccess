@@ -4,6 +4,10 @@ DirectoryIndex index.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Legacy asset folder redirects
+  RewriteRule ^images/Magazine-cover/(.*)$ /images/magazines/$1 [R=301,L,NE]
+  RewriteRule ^images/gallary/(.*)$ /images/articles/gallery/$1 [R=301,L,NE]
+
   # Redirect legacy article URLs to their clean route when a slug is supplied.
   RewriteCond %{THE_REQUEST} \s/+article-view\.html(?:[?\s]) [NC]
   RewriteCond %{QUERY_STRING} (^|&)slug=([^&]+) [NC]

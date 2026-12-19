@@ -30,7 +30,7 @@
       ]
     },
     {
-      "source": "/(css|js|images|fonts)/(.*)",
+      "source": "/(css|js|images|fonts|pdfs)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -93,6 +93,16 @@
     {
       "source": "/pages/index",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/images/Magazine-cover/:path*",
+      "destination": "/images/magazines/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/images/gallary/:path*",
+      "destination": "/images/articles/gallery/:path*",
       "permanent": true
     },
     {

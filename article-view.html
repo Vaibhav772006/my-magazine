@@ -929,6 +929,8 @@ body.ed-article-page .footer-bottom-links a,
 
 
 
+
+
   <nav class="mag-breadcrumb-nav" aria-label="Breadcrumb">
     <div class="mag-breadcrumb-container">
       <a href="/"><i class="fas fa-home"></i> Home</a>
@@ -957,7 +959,7 @@ body.ed-article-page .footer-bottom-links a,
     <main class="ed-article-main">
       <!-- Uncropped Vertical Cover Frame Showcase -->
       <div class="ed-article-cover-frame" id="article-cover-frame">
-        <img id="article-cover" class="ed-article-hero-img" src="/images/article-pdf&cover/alejandro-calle-cover.jpg" alt="Alejandro Calle and Tech In A Tux: Making Tech Support Accessible to Everyone Cover" onerror="this.onerror=null;this.src='/images/assets/bg.jpg';" />
+        <img id="article-cover" class="ed-article-hero-img" src="/images/articles/featured/alejandro-calle-cover.jpg" alt="Alejandro Calle and Tech In A Tux: Making Tech Support Accessible to Everyone Cover" onerror="this.onerror=null;this.src='/images/assets/bg.jpg';" />
         <span class="ed-article-cover-badge" id="article-cover-badge"><i class="fas fa-award"></i> The Empire Insight Official Cover Feature</span>
       </div>
 
@@ -1028,7 +1030,7 @@ body.ed-article-page .footer-bottom-links a,
     </p>
 
     <figure class="ed-article-inline-figure">
-      <img src="/images/article-pdf&cover/alejandro-calle-team.png" alt="Tech In A Tux founder Alejandro Calle celebrating with colleagues and community members" loading="lazy" />
+      <img src="/images/articles/gallery/alejandro-calle-team.png" alt="Tech In A Tux founder Alejandro Calle celebrating with colleagues and community members" loading="lazy" />
       <figcaption><i class="fas fa-camera"></i> Alejandro Calle with peers and community partners, building connection and accessible tech support together.</figcaption>
     </figure>
 
@@ -1321,6 +1323,8 @@ body.ed-article-page .footer-bottom-links a,
 
 
 
+
+
 <script>
     const urlParams = new URLSearchParams(window.location.search);
     let articleId = urlParams.get('slug') || urlParams.get('id');
@@ -1347,7 +1351,7 @@ body.ed-article-page .footer-bottom-links a,
     }[character]));
 
     function resolveCover(cover) {
-      if (!cover) return "/images/article-pdf%26cover/article1.jpg";
+      if (!cover) return "/images/articles/beyond-business/article1.jpg";
       const trimmed = String(cover).trim();
       if (/^(?:https?:)?\/\//i.test(trimmed) || trimmed.startsWith('data:')) {
         return trimmed;

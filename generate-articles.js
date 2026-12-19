@@ -583,7 +583,7 @@ const renderedFooterHtml = rawFooterTpl
 // ── Universal Cover / Asset Resolution (Supports external URLs & local assets) ──
 function resolveCover(cover, prefix = '') {
   if (!cover) {
-    const fallback = 'images/article-pdf%26cover/article1.jpg';
+    const fallback = 'images/articles/beyond-business/article1.jpg';
     return prefix ? `${prefix}${fallback}` : `/${fallback}`;
   }
   const trimmed = String(cover).trim();
@@ -602,7 +602,7 @@ function resolveCover(cover, prefix = '') {
 }
 
 function resolveAbsoluteCover(cover) {
-  if (!cover) return `${SITE_URL}/images/article-pdf%26cover/article1.jpg`;
+  if (!cover) return `${SITE_URL}/images/articles/beyond-business/article1.jpg`;
   const trimmed = String(cover).trim();
   if (/^https?:\/\//i.test(trimmed)) {
     return trimmed;

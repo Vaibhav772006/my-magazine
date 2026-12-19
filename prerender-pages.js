@@ -49,7 +49,7 @@ function formatDate(dateStr) {
   } catch(e) { return dateStr; }
 }
 
-function safeCoverPath(cover, fallback = 'images/article-pdf%26cover/article1.jpg') {
+function safeCoverPath(cover, fallback = 'images/articles/beyond-business/article1.jpg') {
   if (!cover) return fallback;
   const trimmed = String(cover).trim();
   if (/^(?:https?:)?\/\//i.test(trimmed) || trimmed.startsWith('data:')) {
@@ -63,7 +63,7 @@ function safeCoverPath(cover, fallback = 'images/article-pdf%26cover/article1.jp
 }
 
 function resolveAbsoluteCover(cover) {
-  if (!cover) return `${SITE_URL}/images/article-pdf%26cover/article1.jpg`;
+  if (!cover) return `${SITE_URL}/images/articles/beyond-business/article1.jpg`;
   const trimmed = String(cover).trim();
   if (/^https?:\/\//i.test(trimmed)) {
     return trimmed;
@@ -234,7 +234,7 @@ if (fs.existsSync(magazineHtmlPath)) {
   const magazineCardsHtml = magazines.map((mag, i) => {
     const id    = encodeURIComponent(mag.id);
     const title = escapeHtml(mag.title);
-    const cover = safeCoverPath(mag.cover, 'images/Magazine-cover/cover-2026-alejandro-calle.jpg');
+    const cover = safeCoverPath(mag.cover, 'images/magazines/cover-2026-alejandro-calle.jpg');
     const badge = [mag.volume, mag.issue].filter(Boolean).join(' • ');
     const date  = mag.publishedDate
       ? new Date(mag.publishedDate).toLocaleDateString('en-US', { year: 'numeric', month: 'long' })
@@ -590,7 +590,7 @@ ${navbarHtml}
 
       <div class="mag-landing-actions">
         <a href="/magazine/${encodeURIComponent(mag.id)}/read" class="btn-read-now"><i class="fas fa-book-open"></i> Read Online Free</a>
-        ${mag.pdfUrl ? `<a href="${mag.pdfUrl}" class="btn-download-pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Download PDF</a>` : ''}
+        ${mag.pdfUrl ? `<a href="/${safeCoverPath(mag.pdfUrl)}" class="btn-download-pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Download PDF</a>` : ''}
       </div>
     </div>
   </main>

@@ -58,8 +58,8 @@ Each object in `js/magazines.json` supports the following standardized schema:
 | `publishedDate`| string (ISO)| **Yes** | ISO-8601 date for SEO structured data | `"2025-07-15"` |
 | `category` | string | **Yes** | Category for filtering pills | `"Leadership & Business"`, `"Technology & AI"`, `"Finance & Markets"`, `"Sustainability & ESG"`, `"Workplace & Culture"` |
 | `tags` | string[] | Optional | Array of topic tags for search & SEO | `["Leadership", "Strategy", "Culture"]` |
-| `cover` | string | **Yes** | Path or URL to high-resolution cover image | `"../images/Magazine-cover/demo1.jpg"` |
-| `pdfUrl` | string | Optional | Path to downloadable PDF copy | `"../images/article-pdf&cover/Article No 1.pdf"` |
+| `cover` | string | **Yes** | Path or URL to high-resolution cover image | `"../images/magazines/cover-2026-seher-farooq.jpg"` |
+| `pdfUrl` | string | Optional | Path to downloadable PDF copy | `"../pdfs/seher-farooq-2026.pdf"` |
 | `featured` | boolean | Optional | Highlights issue with a star badge | `true` or `false` |
 | `status` | string | Optional | Publication state | `"Published"` or `"Upcoming"` |
 | `readingTime`| string | Optional | Estimated reader time | `"35 min read"` |
@@ -92,8 +92,8 @@ To add a new magazine, open `js/magazines.json` and insert a new object at the t
   "publishedDate": "2025-12-01",
   "category": "Technology & AI",
   "tags": ["Biotech", "Artificial Intelligence", "Healthcare", "Innovation"],
-  "cover": "../images/assets/hero1.jpeg",
-  "pdfUrl": "../images/article-pdf&cover/Article No 1.pdf",
+  "cover": "../images/magazines/cover-2026-seher-farooq.jpg",
+  "pdfUrl": "../pdfs/seher-farooq-2026.pdf",
   "featured": true,
   "status": "Published",
   "readingTime": "38 min read",

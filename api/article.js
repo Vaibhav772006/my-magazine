@@ -81,7 +81,7 @@ function formatDate(dateStr) {
 }
 
 function resolveCoverUrl(cover) {
-  if (!cover) return `${SITE_URL}/images/article-pdf&cover/article1.jpg`;
+  if (!cover) return `${SITE_URL}/images/articles/beyond-business/article1.jpg`;
   if (cover.startsWith('http://') || cover.startsWith('https://')) return cover;
   let clean = cover.replace(/^(\.\.\/)+/, '').replace(/^\//, '');
   if (clean.startsWith('magazine/')) clean = clean.replace(/^magazine\//, '');
@@ -801,7 +801,7 @@ function renderArticlePage(article, allArticles) {
   // Sidebar stories
   const otherStories = (allArticles || []).filter(a => a.id !== article.id && a.visible !== false).slice(0, 5);
   const sidebarHtml = otherStories.map(a => {
-    const sCover = resolveAssetPath(a.cover) || '/images/article-pdf&cover/article1.jpg';
+    const sCover = resolveAssetPath(a.cover) || '/images/articles/beyond-business/article1.jpg';
     return `
       <a href="/article/${encodeURIComponent(a.slug)}" class="ed-sidebar-story">
         <img src="${sCover}" alt="${escapeAttr(a.title)}" class="ed-sidebar-story-img" loading="lazy" />

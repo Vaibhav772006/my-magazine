@@ -56,8 +56,8 @@ Each object inside the `js/articles.json` array supports the following fields:
 | `publishedDate`| string (ISO)| **Yes** | ISO-8601 publication date | `"2026-10-14"` |
 | `readingTime`| string | Optional | Estimated reading duration | `"8 min read"` |
 | `featured` | boolean | Optional | Sets as premier story | `true` or `false` |
-| `cover` | string | **Yes** | Path to the cover image (vertical or horizontal) | `"images/article-pdf&cover/alejandro-calle-cover.jpg"` |
-| `gallery` | string[] | Optional | Array of additional inline images | `["images/article-pdf&cover/alejandro-calle-team.png"]` |
+| `cover` | string | **Yes** | Path to the cover image (vertical or horizontal) | `"images/articles/featured/alejandro-calle-cover.jpg"` |
+| `gallery` | string[] | Optional | Array of additional inline images | `["images/articles/gallery/alejandro-calle-team.png"]` |
 | `tags` | string[] | Optional | Array of topic tags for SEO | `["Tech Entrepreneurship", "AI", "Leadership"]` |
 | `excerpt` | string | Optional | 1-2 sentence preview for cards & meta tags | `"Most people only think about their computer when it stops working..."` |
 | `quotes` | string[] | Optional | Array of inspirational pull quotes from the leader | `["Don't wait until you know everything to begin.", ...]` |
@@ -86,9 +86,9 @@ To add an article, open `magazine/js/articles.json` and paste this block at the 
     "publishedDate": "2026-10-20",
     "readingTime": "6 min read",
     "featured": true,
-    "cover": "images/article-pdf&cover/your-cover-image.jpg",
+    "cover": "images/articles/featured/your-cover-image.jpg",
     "gallery": [
-      "images/article-pdf&cover/your-inline-photo.png"
+      "images/articles/gallery/your-inline-photo.png"
     ],
     "tags": [
       "Global Business Leaders",
@@ -100,7 +100,7 @@ To add an article, open `magazine/js/articles.json` and paste this block at the 
       "Leadership is about creating the conditions for others to succeed.",
       "Innovation begins where convention ends."
     ],
-    "content": "<h3>The Journey Behind the Achievement</h3><p>First paragraph of the article narrative goes here.</p><blockquote class=\"ed-article-pullquote\"><span class=\"ed-quote-mark\">&ldquo;</span>Leadership is about creating the conditions for others to succeed.<cite>&mdash; Executive Name</cite></blockquote><h3>Scaling with Purpose</h3><p>Second section narrative exploring strategy and human impact.</p><figure class=\"ed-article-inline-figure\"><img src=\"images/article-pdf&cover/your-inline-photo.png\" alt=\"Executive in action\" loading=\"lazy\" /><figcaption><i class=\"fas fa-camera\"></i> Executive Name collaborating with teams.</figcaption></figure><h3>Looking Ahead</h3><p>Conclusion discussing future outlook and industry implications.</p>",
+    "content": "<h3>The Journey Behind the Achievement</h3><p>First paragraph of the article narrative goes here.</p><blockquote class=\"ed-article-pullquote\"><span class=\"ed-quote-mark\">&ldquo;</span>Leadership is about creating the conditions for others to succeed.<cite>&mdash; Executive Name</cite></blockquote><h3>Scaling with Purpose</h3><p>Second section narrative exploring strategy and human impact.</p><figure class=\"ed-article-inline-figure\"><img src=\"images/articles/gallery/your-inline-photo.png\" alt=\"Executive in action\" loading=\"lazy\" /><figcaption><i class=\"fas fa-camera\"></i> Executive Name collaborating with teams.</figcaption></figure><h3>Looking Ahead</h3><p>Conclusion discussing future outlook and industry implications.</p>",
     "seo": {
       "metaTitle": "Executive Name: Article Headline | The Empire Insight",
       "metaDescription": "Discover how Executive Name is leading innovation and building sustainable enterprise growth.",
@@ -120,7 +120,7 @@ To add an article, open `magazine/js/articles.json` and paste this block at the 
 
 ## 4. How to Upload in Bulk
 
-1. **Place your images** inside `magazine/images/article-pdf&cover/`.
+1. **Place your images** inside `magazine/images/articles/featured/` (for Featured Stories), `magazine/images/articles/beyond-business/` (for Beyond Business articles), and `magazine/images/articles/gallery/` (for inline photos).
 2. Open `magazine/js/articles.json`.
 3. Add as many article objects as you want to the JSON array.
 4. That's it!

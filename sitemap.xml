@@ -7,51 +7,63 @@
   <!-- Primary Website Pages -->
   <url>
     <loc>https://www.theempireinsight.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.theempireinsight.com/magazine</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://www.theempireinsight.com/article</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.theempireinsight.com/beyond-business</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.theempireinsight.com/about</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://www.theempireinsight.com/contact</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
-  <!-- Published Magazine Editions (9 editions) -->
+  <!-- Published Magazine Editions (8 editions) -->
   <url>
-    <loc>https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://www.theempireinsight.com/magazine/most-influential-women-in-global-business-dr-zarine-manchanda-2026</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026/read</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://www.theempireinsight.com/magazine/most-influential-women-in-global-business-dr-zarine-manchanda-2026/read</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/magazine/design-innovator-of-the-year-suman-suneja-2026</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/magazine/design-innovator-of-the-year-suman-suneja-2026/read</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -64,6 +76,18 @@
   <url>
     <loc>https://www.theempireinsight.com/magazine/inspiring-woman-leader-ahlaianne-garfinkel-2026/read</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026/read</loc>
+    <lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -115,44 +139,20 @@
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
-  <url>
-    <loc>https://www.theempireinsight.com/magazine/business-woman-2026</loc>
-    <lastmod>2026-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.theempireinsight.com/magazine/business-woman-2026/read</loc>
-    <lastmod>2026-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://www.theempireinsight.com/magazine/marketing-leaders-2026</loc>
-    <lastmod>2026-04-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.theempireinsight.com/magazine/marketing-leaders-2026/read</loc>
-    <lastmod>2026-04-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://www.theempireinsight.com/magazine/tech-leaders-2026</loc>
-    <lastmod>2026-05-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.theempireinsight.com/magazine/tech-leaders-2026/read</loc>
-    <lastmod>2026-05-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-  </url>
 
-  <!-- Published Articles (45 stories) -->
+  <!-- Published Articles (47 stories) -->
+  <url>
+    <loc>https://www.theempireinsight.com/article/dr-zarine-manchanda-where-compassion-meets-commerce-mumbai</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.theempireinsight.com/article/suman-suneja-murano-lighting-hospitality-design-laughter-yoga-uae</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
   <url>
     <loc>https://www.theempireinsight.com/article/fed-raises-interest-rates-to-4-4-25-what-it-means-for-mortgages-credit-cards-and-savings</loc>
     <lastmod>2026-12-12</lastmod>

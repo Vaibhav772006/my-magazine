@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   function resolveCover(cover) {
-    if (!cover) return "/images/article-pdf%26cover/article1.jpg";
+    if (!cover) return "/images/articles/beyond-business/article1.jpg";
     if (cover.startsWith("http://") || cover.startsWith("https://")) {
       return cover.replace(/article-pdf&cover/g, 'article-pdf%26cover');
     }
@@ -97,7 +97,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         card.innerHTML = `
           <a href="${articleUrl}" class="ed-story-cover-link" aria-label="Read ${article.title}">
-            <img src="${coverSrc}" alt="${article.title}" class="ed-story-cover" loading="lazy" onerror="this.onerror=null;this.src='/images/article-pdf%26cover/article1.jpg';" />
+            <img src="${coverSrc}" alt="${article.title}" class="ed-story-cover" loading="lazy" onerror="this.onerror=null;this.src='/images/articles/beyond-business/article1.jpg';" />
           </a>
           <div class="ed-story-body">
             <div class="ed-story-meta-row">

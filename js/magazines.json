@@ -22,7 +22,7 @@
     "Philanthropy",
     "Hospitality Leadership"
   ],
-  "cover": "../images/Magazine-cover/cover-2026-dr-zarine-manchanda.jpg",
+  "cover": "../images/magazines/cover-2026-dr-zarine-manchanda.jpg",
   "featured": true,
   "readingTime": "8 min read",
   "editor": {
@@ -56,7 +56,7 @@
       "type": "article",
       "title": "The Most Influential Women in Global Business, 2026 | The Empire Insight",
       "description": "Discover Dr. Zarine Manchanda, CEO of Zarine Manchanda Company, and her approach to purpose-led business, hospitality and philanthropy.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-dr-zarine-manchanda.jpg",
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-dr-zarine-manchanda.jpg",
       "imageAlt": "The Most Influential Women in Global Business magazine cover featuring Dr. Zarine Manchanda, Chief Executive Officer of Zarine Manchanda Company",
       "siteName": "The Empire Insight",
       "locale": "en_GB",
@@ -68,7 +68,7 @@
       "card": "summary_large_image",
       "title": "Most Influential Women in Global Business 2026 | Dr. Zarine Manchanda",
       "description": "Explore purpose-led business and leadership with Dr. Zarine Manchanda, CEO of Zarine Manchanda Company.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-dr-zarine-manchanda.jpg"
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-dr-zarine-manchanda.jpg"
     },
     "structuredData": {
       "@context": "https://schema.org",
@@ -78,7 +78,7 @@
       "datePublished": "2026-12-15",
       "dateModified": "2026-12-15",
       "inLanguage": "en-GB",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-dr-zarine-manchanda.jpg",
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-dr-zarine-manchanda.jpg",
       "url": "https://www.theempireinsight.com/magazine/most-influential-women-in-global-business-dr-zarine-manchanda-2026",
       "contentLocation": {
         "@type": "Country",
@@ -146,7 +146,7 @@
     "UAE Design Leaders",
     "Business Leadership"
   ],
-  "cover": "../images/Magazine-cover/cover-2026-suman-suneja.jpg",
+  "cover": "../images/magazines/cover-2026-suman-suneja.jpg",
   "featured": true,
   "readingTime": "9 min read",
   "editor": {
@@ -181,7 +181,7 @@
       "type": "article",
       "title": "The Middle East's Most Influential Design Innovator of the Year, 2026 | The Empire Insight",
       "description": "Discover Suman Suneja, Managing Director of Murano Lighting Company LLC, and his approach to hospitality lighting, craftsmanship and bringing joy to every room.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-suman-suneja.jpg",
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-suman-suneja.jpg",
       "imageAlt": "The Middle East's Most Influential Design Innovator of the Year magazine cover featuring Suman Suneja, Managing Director of Murano Lighting Company LLC",
       "siteName": "The Empire Insight",
       "locale": "en_GB",
@@ -193,7 +193,7 @@
       "card": "summary_large_image",
       "title": "Design Innovator of the Year 2026 | Suman Suneja",
       "description": "Explore bespoke hospitality lighting and design craftsmanship with Suman Suneja, Managing Director of Murano Lighting Company LLC.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-suman-suneja.jpg"
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-suman-suneja.jpg"
     },
     "structuredData": {
       "@context": "https://schema.org",
@@ -203,7 +203,7 @@
       "datePublished": "2026-12-15",
       "dateModified": "2026-12-15",
       "inLanguage": "en-GB",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-suman-suneja.jpg",
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-suman-suneja.jpg",
       "url": "https://www.theempireinsight.com/magazine/design-innovator-of-the-year-suman-suneja-2026",
       "contentLocation": {
         "@type": "Country",
@@ -234,7 +234,7 @@
       }
     }
   },
-  "pdfUrl": "../images/article-pdf&cover/suman-suneja-2026.pdf",
+  "pdfUrl": "../pdfs/suman-suneja-2026.pdf",
   "featuredArticle": {
     "id": "",
     "title": ""
@@ -275,7 +275,7 @@
     "Integrity and Leadership",
     "Social Impact"
   ],
-  "cover": "../images/Magazine-cover/cover-2026-ahlaianne-garfinkel.jpg",
+  "cover": "../images/magazines/cover-2026-ahlaianne-garfinkel.jpg",
   "featured": true,
   "readingTime": "13 min read",
   "editor": {
@@ -315,7 +315,7 @@
       "type": "article",
       "title": "The Inspiring Woman Leader Bridging Justice, Mental Fitness & Success, 2026 | The Empire Insight",
       "description": "Discover Ahlaianne Garfinkel, Founder & CEO of Peaceful Healing LLC and The Unspoken Word, and her mission to make sure no voice is shut out.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-ahlaianne-garfinkel.jpg",
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-ahlaianne-garfinkel.jpg",
       "imageAlt": "The Inspiring Woman Leader magazine cover featuring Ahlaianne Garfinkel, Founder & CEO of Peaceful Healing LLC and The Unspoken Word",
       "siteName": "The Empire Insight",
       "locale": "en_US",
@@ -327,7 +327,7 @@
       "card": "summary_large_image",
       "title": "The Inspiring Woman Leader | Ahlaianne Garfinkel",
       "description": "Explore court advocacy, mental fitness and integrity with Ahlaianne Garfinkel, Founder & CEO of Peaceful Healing LLC.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-ahlaianne-garfinkel.jpg"
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-ahlaianne-garfinkel.jpg"
     },
     "structuredData": {
       "@context": "https://schema.org",
@@ -337,7 +337,7 @@
       "datePublished": "2026-12-03",
       "dateModified": "2026-12-03",
       "inLanguage": "en-US",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-ahlaianne-garfinkel.jpg",
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-ahlaianne-garfinkel.jpg",
       "url": "https://www.theempireinsight.com/magazine/inspiring-woman-leader-ahlaianne-garfinkel-2026",
       "contentLocation": {
         "@type": "Country",
@@ -375,7 +375,7 @@
     }
   },
 
-  "pdfUrl": "../images/article-pdf&cover/ahlaianne-garfinkel-2026.pdf",
+  "pdfUrl": "../pdfs/ahlaianne-garfinkel-2026.pdf",
 
   "featuredArticle": {
     "id": "ahlaianne-garfinkel-justice-mental-fitness-and-success",
@@ -414,7 +414,7 @@
     "Hospitality Marketing",
     "Dubai Business"
   ],
-  "cover": "../images/Magazine-cover/cover-2026-seher-farooq.jpg",
+  "cover": "../images/magazines/cover-2026-seher-farooq.jpg",
   "featured": true,
   "readingTime": "15 min read",
   "editor": {
@@ -450,7 +450,7 @@
       "type": "article",
       "title": "The Visionary Woman Marketing Leader Redefining Hospitality & Brand Growth | The Empire Insight",
       "description": "Discover Seher Farooq, Founder & CEO of XO Consultancy, and her approach to hospitality, brand growth and guest loyalty.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg",
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-seher-farooq.jpg",
       "imageAlt": "The Visionary Woman Marketing Leader magazine cover featuring Seher Farooq, Founder and CEO of XO Consultancy",
       "siteName": "The Empire Insight",
       "locale": "en_GB",
@@ -462,7 +462,7 @@
       "card": "summary_large_image",
       "title": "The Visionary Woman Marketing Leader | Seher Farooq",
       "description": "Explore luxury hospitality marketing and brand growth with Seher Farooq, Founder & CEO of XO Consultancy.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg"
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-seher-farooq.jpg"
     },
     "structuredData": {
       "@context": "https://schema.org",
@@ -472,7 +472,7 @@
       "datePublished": "2026-11-10",
       "dateModified": "2026-11-10",
       "inLanguage": "en-GB",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-seher-farooq.jpg",
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-seher-farooq.jpg",
       "url": "https://www.theempireinsight.com/magazine/visionary-woman-marketing-leader-seher-farooq-2026",
       "contentLocation": {
         "@type": "Country",
@@ -503,7 +503,7 @@
       }
     }
   },
-  "pdfUrl": "../images/article-pdf&cover/seher-farooq-2026.pdf",
+  "pdfUrl": "../pdfs/seher-farooq-2026.pdf",
   "featuredArticle": {
     "id": "",
     "title": ""
@@ -542,7 +542,7 @@
     "Fan Making Workshops UK",
     "British Crafts"
   ],
-  "cover": "../images/Magazine-cover/cover-2026-victoria-ajoku.jpg",
+  "cover": "../images/magazines/cover-2026-victoria-ajoku.jpg",
   "featured": true,
   "readingTime": "7 min read",
   "editor": {
@@ -586,7 +586,7 @@
       "type": "article",
       "title": "The Inspiring Creative Entrepreneur: Victoria Ajoku | The Empire Insight",
       "description": "Discover Victoria Ajoku, UK Ambassador for Fan Making, and her mission to give a critically endangered UK craft a bold new future.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-victoria-ajoku.jpg",
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-victoria-ajoku.jpg",
       "imageAlt": "The Inspiring Creative Entrepreneur magazine cover featuring Victoria Ajoku, Master Fan Maker and UK Ambassador for Fan Making",
       "siteName": "The Empire Insight",
       "locale": "en_GB",
@@ -598,7 +598,7 @@
       "card": "summary_large_image",
       "title": "The Inspiring Creative Entrepreneur | Victoria Ajoku",
       "description": "Explore UK heritage crafts, fan making workshops and creative entrepreneurship with Victoria Ajoku, UK Ambassador for Fan Making.",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-victoria-ajoku.jpg"
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-victoria-ajoku.jpg"
     },
     "structuredData": {
       "@context": "https://schema.org",
@@ -608,7 +608,7 @@
       "datePublished": "2026-11-05",
       "dateModified": "2026-11-05",
       "inLanguage": "en-GB",
-      "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-victoria-ajoku.jpg",
+      "image": "https://www.theempireinsight.com/images/magazines/cover-2026-victoria-ajoku.jpg",
       "url": "https://www.theempireinsight.com/magazine/inspiring-creative-entrepreneur-victoria-ajoku-2026",
       "contentLocation": {
         "@type": "Country",
@@ -679,7 +679,7 @@
       "Professional Success",
       "Female Founders"
     ],
-    "cover": "../images/Magazine-cover/cover-2026-phyllis-j-wright.jpg",
+    "cover": "../images/magazines/cover-2026-phyllis-j-wright.jpg",
     "featured": true,
     "readingTime": "45 min read",
     "pageCount": 68,
@@ -720,7 +720,7 @@
         "type": "article",
         "title": "The Visionary Career Coach: Phyllis J. Wright | The Empire Insight",
         "description": "Discover Phyllis J. Wright, PMP, Founder of Wisdom in Action Coaching, and explore career advancement, professional development, and authentic leadership.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-phyllis-j-wright.jpg",
+        "image": "https://www.theempireinsight.com/images/magazines/cover-2026-phyllis-j-wright.jpg",
         "imageAlt": "The Visionary Career Coach magazine cover featuring Phyllis J. Wright, PMP, Founder of Wisdom in Action Coaching",
         "siteName": "The Empire Insight",
         "locale": "en_US",
@@ -732,7 +732,7 @@
         "card": "summary_large_image",
         "title": "The Visionary Career Coach | Phyllis J. Wright",
         "description": "Explore career coaching, authentic leadership, and professional advancement with Phyllis J. Wright, PMP.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-phyllis-j-wright.jpg"
+        "image": "https://www.theempireinsight.com/images/magazines/cover-2026-phyllis-j-wright.jpg"
       },
       "structuredData": {
         "@context": "https://schema.org",
@@ -745,7 +745,7 @@
         "dateModified": "2026-10-31",
         "inLanguage": "en",
         "numberOfPages": 68,
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-phyllis-j-wright.jpg",
+        "image": "https://www.theempireinsight.com/images/magazines/cover-2026-phyllis-j-wright.jpg",
         "url": "https://www.theempireinsight.com/magazine/visionary-career-coach-2026",
         "isPartOf": {
           "@type": "Periodical",
@@ -764,7 +764,7 @@
         }
       }
     },
-    "pdfUrl": "../images/article-pdf&cover/phyllis-j-wright-career-coach-2026.pdf",
+    "pdfUrl": "../pdfs/phyllis-j-wright-career-coach-2026.pdf",
     "featuredArticle": {
            },
     "relatedArticles": [
@@ -796,7 +796,7 @@
       "Accessible Tech Support",
       "Canadian Leaders"
     ],
-    "cover": "../images/Magazine-cover/cover-2026-alejandro-calle.jpg",
+    "cover": "../images/magazines/cover-2026-alejandro-calle.jpg",
     "featured": false,
     "readingTime": "",
     "pageCount": "",
@@ -824,7 +824,7 @@
         "type": "article",
         "title": "The Visionary Tech Entrepreneur 2026: Alejandro Calle | The Empire Insight",
         "description": "Discover the October 2026 edition of The Empire Insight featuring Alejandro Calle, Founder & CEO of Tech In A Tux. Bridging the digital divide with curiosity and compassion.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-business-woman.jpg",
+        "image": "https://www.theempireinsight.com/images/magazines/cover-2026-business-woman.jpg",
         "imageAlt": "Cover of The Empire Insight Business Woman of the Year 2026",
         "siteName": "The Empire Insight",
         "locale": "en_US",
@@ -836,7 +836,7 @@
         "card": "summary_large_image",
         "title": "Business Woman of the Year 2026",
         "description": "Profiles of inspiring women leaders shaping a stronger tomorrow.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-alejandro-calle.jpg"
+        "image": "https://www.theempireinsight.com/images/magazines/cover-2026-alejandro-calle.jpg"
       },
       "structuredData": {
         "@context": "https://schema.org",
@@ -848,7 +848,7 @@
         "datePublished": "2026-03-01",
         "dateModified": "2026-10-14",
         "inLanguage": "en",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-alejandro-calle.jpg",
+        "image": "https://www.theempireinsight.com/images/magazines/cover-2026-alejandro-calle.jpg",
         "url": "https://www.theempireinsight.com/magazine/alejandro-calle-tech-in-a-tux-accessible-tech-support",
         "isPartOf": {
           "@type": "Periodical",
@@ -894,7 +894,7 @@
       "GCC Business",
       "Inspiring Women"
     ],
-    "cover": "../images/Magazine-cover/cover-2026-eman-al-mannai.jpg",
+    "cover": "../images/magazines/cover-2026-eman-al-mannai.jpg",
     "featured": false,
     "readingTime": "",
     "pageCount": "",
@@ -922,7 +922,7 @@
         "type": "article",
         "title": "The Most Inspiring Female Personality 2026: Eman Mohammed Al Mannai | The Empire Insight",
         "description": "Discover the October 2026 edition of The Empire Insight featuring Eman Mohammed Al Mannai, Head of Sales at Infracorp and the first Bahraini woman to earn the CIPS credential.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-eman-al-mannai.jpg",
+        "image": "https://www.theempireinsight.com/images/magazines/cover-2026-eman-al-mannai.jpg",
         "imageAlt": "Cover of The Empire Insight October 2026 featuring Eman Mohammed Al Mannai",
         "siteName": "The Empire Insight",
         "locale": "en_US",
@@ -934,7 +934,7 @@
         "card": "summary_large_image",
         "title": "The Most Inspiring Female Personality to Watch in 2026: Eman Mohammed Al Mannai",
         "description": "A profile of the Bahraini real estate leader shaping skylines and opening doors for the next generation of women.",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-eman-al-mannai.jpg"
+        "image": "https://www.theempireinsight.com/images/magazines/cover-2026-eman-al-mannai.jpg"
       },
       "structuredData": {
         "@context": "https://schema.org",
@@ -946,7 +946,7 @@
         "datePublished": "2026-10-20",
         "dateModified": "2026-10-20",
         "inLanguage": "en",
-        "image": "https://www.theempireinsight.com/images/Magazine-cover/cover-2026-eman-al-mannai.jpg",
+        "image": "https://www.theempireinsight.com/images/magazines/cover-2026-eman-al-mannai.jpg",
         "url": "https://www.theempireinsight.com/magazine/the-most-inspiring-female-personality-to-watch-2026",
         "isPartOf": {
           "@type": "Periodical",
